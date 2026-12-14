@@ -1,0 +1,1001 @@
+id,name,age,location,clue_type,danger_level
+1,Cora Bautista,45,Plaza,Receipt,5
+2,Ana Soriano,58,Church,Torn Cloth,4
+3,Pedro Dela Cruz,17,Barangay Hall,Muddy Boots,3
+4,Andres Aquino,47,Barangay Hall,Torn Cloth,4
+5,Nena Reyes,25,Carinderia,Fingerprint,9
+6,Liza Salazar,71,Carinderia,Mango Peel,6
+7,Grace Navarro,58,Rice Field,CCTV,5
+8,Nena Mercado,80,Carinderia,Muddy Boots,5
+9,Luz Bautista,52,Sari-sari Store,Footprint,1
+10,Cora Castillo,70,Market,Witness Report,10
+11,Luz Valdez,41,Pier,Witness Report,2
+12,Carlo Valdez,60,Plaza,Fingerprint,10
+13,Andres Aquino,16,Barangay Hall,CCTV,4
+14,Ana Navarro,69,Basketball Court,Footprint,5
+15,Luz Navarro,78,Sari-sari Store,Muddy Boots,5
+16,Berto Salazar,78,Rice Field,Receipt,6
+17,Rey Salazar,29,Plaza,Footprint,9
+18,Grace Aquino,26,Rice Field,Footprint,2
+19,Jolo Cruz,35,Carinderia,Fingerprint,5
+20,Migo Castillo,43,Barangay Hall,Footprint,6
+21,Pedro Ramos,17,Church,Fingerprint,4
+22,Lito Bautista,22,Church,CCTV,3
+23,Celia Dela Cruz,69,School,CCTV,9
+24,Ramon Navarro,80,Market,CCTV,8
+25,Rico Bautista,15,Carinderia,Mango Peel,4
+26,Liza Domingo,26,Market,Muddy Boots,6
+27,Cora Villanueva,41,Pier,Torn Cloth,2
+28,Cora Castillo,46,Plaza,Mango Peel,1
+29,Ferdie Villanueva,17,Market,Fingerprint,5
+30,Nico Reyes,21,Rice Field,Muddy Boots,7
+31,Irene Aquino,77,Pier,Torn Cloth,10
+32,Pedro Mendoza,21,Sari-sari Store,Mango Peel,2
+33,Irene Soriano,27,Rice Field,CCTV,10
+34,Andres Pascual,66,Sari-sari Store,Receipt,9
+35,Ferdie Mercado,45,Pier,Footprint,2
+36,Reynaldo Navarro,29,Pier,Witness Report,9
+37,Ferdie Villanueva,62,School,Torn Cloth,4
+38,Reyes Bautista,72,Barangay Hall,Receipt,4
+39,Jose Flores,72,Sari-sari Store,Witness Report,8
+40,Pedro Valdez,58,Basketball Court,CCTV,1
+41,Pedro Torres,20,Sari-sari Store,Receipt,1
+42,Reyes Villanueva,57,Basketball Court,CCTV,6
+43,Mark Mendoza,66,Rice Field,Receipt,6
+44,Bea Villanueva,17,Plaza,Footprint,10
+45,Jose Flores,20,Rice Field,Muddy Boots,8
+46,Rico Santos,39,Plaza,Torn Cloth,2
+47,Pedro Torres,48,Carinderia,Torn Cloth,3
+48,Grace Mercado,31,Rice Field,Torn Cloth,7
+49,Bea Castillo,39,Rice Field,Footprint,9
+50,Ramon Mercado,30,Market,CCTV,6
+51,Ramon Aquino,57,Plaza,Receipt,7
+52,Andres Navarro,73,School,Witness Report,3
+53,Jose Pascual,26,School,Fingerprint,5
+54,Bea Santos,18,Pier,Torn Cloth,6
+55,Carlo Soriano,38,Barangay Hall,Receipt,2
+56,Carlo Navarro,74,Barangay Hall,Mango Peel,8
+57,Luz Navarro,58,Rice Field,Footprint,7
+58,Berto Salazar,28,Church,Witness Report,9
+59,Rey Soriano,39,Market,Mango Peel,8
+60,Reynaldo Aquino,37,Carinderia,CCTV,3
+61,Nena Mercado,69,Barangay Hall,Muddy Boots,3
+62,Ana Torres,71,School,Footprint,1
+63,Celia Reyes,41,Rice Field,Witness Report,7
+64,Ana Ramos,45,Church,Fingerprint,3
+65,Grace Flores,65,School,Receipt,6
+66,Maria Castillo,65,School,Torn Cloth,10
+67,Berto Torres,51,Basketball Court,Fingerprint,1
+68,Luz Bautista,79,Sari-sari Store,Torn Cloth,4
+69,Reynaldo Cruz,31,Carinderia,Receipt,2
+70,Celia Pascual,51,Basketball Court,Footprint,8
+71,Dante Ramos,32,Pier,CCTV,6
+72,Ramon Ramos,33,Pier,Fingerprint,4
+73,Reyes Ramos,37,Rice Field,Torn Cloth,10
+74,Rico Santos,21,Market,CCTV,9
+75,Sandro Soriano,35,Market,Muddy Boots,2
+76,Reynaldo Soriano,37,Carinderia,Muddy Boots,9
+77,Jose Reyes,55,Market,Muddy Boots,6
+78,Rey Valdez,27,Basketball Court,Torn Cloth,8
+79,Rey Torres,47,Carinderia,Muddy Boots,8
+80,Irene Pascual,39,School,CCTV,6
+81,Ramon Soriano,42,Plaza,CCTV,9
+82,Irene Pascual,57,Plaza,Mango Peel,2
+83,Jose Garcia,76,Pier,Mango Peel,2
+84,Nico Bautista,38,Market,Muddy Boots,7
+85,Cora Castillo,27,Pier,Footprint,6
+86,Ferdie Navarro,25,Market,CCTV,5
+87,Jolo Villanueva,15,Sari-sari Store,Torn Cloth,6
+88,Ana Villanueva,18,Carinderia,Witness Report,1
+89,Tessa Cruz,57,Church,Fingerprint,5
+90,Nico Mendoza,63,Basketball Court,Witness Report,6
+91,Liza Reyes,22,Plaza,CCTV,5
+92,Sandro Flores,77,Sari-sari Store,Receipt,6
+93,Juan Salazar,71,Pier,Footprint,3
+94,Reyes Flores,75,Market,Torn Cloth,10
+95,Luz Navarro,15,Carinderia,Mango Peel,8
+96,Sandro Cruz,68,Pier,Footprint,10
+97,Rico Cruz,26,Barangay Hall,CCTV,5
+98,Reynaldo Villanueva,17,Barangay Hall,Fingerprint,5
+99,Nico Bautista,58,School,Footprint,6
+100,Grace Garcia,59,Church,Footprint,4
+101,Nico Valdez,48,School,Torn Cloth,4
+102,Bea Soriano,41,Barangay Hall,Fingerprint,3
+103,Nena Aquino,70,Basketball Court,Witness Report,2
+104,Andres Domingo,46,Church,CCTV,9
+105,Luz Flores,62,Market,Witness Report,1
+106,Migo Soriano,18,Sari-sari Store,Torn Cloth,3
+107,Jose Villanueva,50,Barangay Hall,Fingerprint,9
+108,Cora Ramos,26,Basketball Court,CCTV,8
+109,Tessa Soriano,73,Plaza,Receipt,1
+110,Carlo Flores,21,Market,Receipt,10
+111,Dante Torres,61,Sari-sari Store,Receipt,10
+112,Reynaldo Aquino,16,School,Fingerprint,1
+113,Cora Bautista,40,Sari-sari Store,Muddy Boots,3
+114,Juan Villanueva,61,Rice Field,Torn Cloth,2
+115,Nico Villanueva,37,Market,Footprint,1
+116,Tessa Villanueva,16,Pier,Torn Cloth,3
+117,Pedro Ramos,50,School,Receipt,9
+118,Lito Flores,58,Market,Torn Cloth,9
+119,Pedro Salazar,30,Rice Field,Receipt,9
+120,Berto Garcia,78,Market,Fingerprint,1
+121,Ana Domingo,57,School,Fingerprint,10
+122,Tessa Salazar,23,Pier,Fingerprint,5
+123,Reyes Ramos,47,Church,CCTV,9
+124,Carlo Ramos,20,Sari-sari Store,CCTV,5
+125,Dante Cruz,61,Sari-sari Store,Witness Report,10
+126,Irene Pascual,73,Basketball Court,Mango Peel,7
+127,Rey Mercado,22,Pier,Mango Peel,8
+128,Lito Bautista,72,Pier,Fingerprint,1
+129,Ferdie Castillo,23,Plaza,CCTV,2
+130,Berto Mercado,72,Carinderia,CCTV,1
+131,Bea Salazar,54,Plaza,Receipt,7
+132,Ferdie Valdez,65,Sari-sari Store,Torn Cloth,10
+133,Grace Cruz,16,Carinderia,Witness Report,5
+134,Reynaldo Torres,48,Rice Field,Muddy Boots,2
+135,Reyes Castillo,62,Barangay Hall,CCTV,3
+136,Reynaldo Reyes,48,Barangay Hall,Receipt,5
+137,Lito Domingo,37,Carinderia,Muddy Boots,5
+138,Mark Navarro,26,School,Fingerprint,2
+139,Celia Villanueva,52,Plaza,Mango Peel,9
+140,Dante Ramos,34,Market,Fingerprint,1
+141,Reynaldo Dela Cruz,20,School,Torn Cloth,6
+142,Cora Valdez,79,Sari-sari Store,Footprint,3
+143,Lito Soriano,58,Market,Torn Cloth,6
+144,Jose Bautista,40,Barangay Hall,CCTV,2
+145,Pedro Castillo,43,Carinderia,Mango Peel,1
+146,Reynaldo Aquino,18,Pier,Torn Cloth,7
+147,Ramon Mercado,15,Basketball Court,Muddy Boots,5
+148,Bea Cruz,35,Barangay Hall,Torn Cloth,4
+149,Irene Garcia,39,Rice Field,Mango Peel,3
+150,Maria Cruz,27,Sari-sari Store,Torn Cloth,9
+151,Luz Garcia,64,Church,Witness Report,8
+152,Bea Valdez,44,School,Receipt,2
+153,Ramon Villanueva,57,Sari-sari Store,Mango Peel,1
+154,Ferdie Bautista,50,Market,Muddy Boots,8
+155,Liza Castillo,40,Sari-sari Store,Muddy Boots,7
+156,Cora Garcia,35,Rice Field,Mango Peel,9
+157,Migo Mendoza,59,Sari-sari Store,Muddy Boots,2
+158,Cora Santos,73,School,Receipt,9
+159,Reynaldo Aquino,67,Carinderia,Footprint,10
+160,Ferdie Cruz,45,Sari-sari Store,Muddy Boots,9
+161,Ramon Garcia,17,Pier,Footprint,4
+162,Ana Domingo,15,Rice Field,Footprint,1
+163,Migo Santos,38,Rice Field,CCTV,2
+164,Ana Mercado,53,Church,CCTV,9
+165,Nico Pascual,17,Sari-sari Store,Mango Peel,10
+166,Cora Flores,29,School,Fingerprint,3
+167,Migo Cruz,75,Barangay Hall,Witness Report,9
+168,Maria Soriano,33,Barangay Hall,Witness Report,7
+169,Nena Pascual,45,Market,Muddy Boots,6
+170,Tessa Dela Cruz,51,Barangay Hall,Torn Cloth,7
+171,Carlo Domingo,27,Sari-sari Store,Witness Report,7
+172,Berto Valdez,16,Rice Field,CCTV,3
+173,Celia Salazar,39,Pier,Footprint,7
+174,Pedro Mercado,45,Sari-sari Store,Mango Peel,3
+175,Rico Reyes,80,School,Receipt,6
+176,Maria Valdez,76,School,Receipt,5
+177,Maria Bautista,36,Pier,Receipt,4
+178,Jose Bautista,71,School,CCTV,1
+179,Ana Flores,67,Pier,CCTV,1
+180,Cora Valdez,38,Pier,Receipt,8
+181,Sandro Aquino,62,Sari-sari Store,CCTV,6
+182,Grace Aquino,34,Carinderia,Footprint,3
+183,Jose Santos,33,Church,Torn Cloth,8
+184,Sandro Mercado,31,Rice Field,Receipt,2
+185,Irene Dela Cruz,79,Rice Field,Fingerprint,5
+186,Grace Soriano,23,Rice Field,Fingerprint,4
+187,Berto Santos,51,School,Mango Peel,3
+188,Carlo Torres,39,School,Torn Cloth,9
+189,Nena Aquino,62,Barangay Hall,CCTV,3
+190,Ana Salazar,73,Barangay Hall,Receipt,7
+191,Celia Salazar,75,Basketball Court,Fingerprint,1
+192,Dante Flores,72,Barangay Hall,Footprint,5
+193,Rico Bautista,48,Basketball Court,Mango Peel,10
+194,Rico Mercado,78,Sari-sari Store,CCTV,10
+195,Bea Santos,44,Rice Field,Receipt,4
+196,Tessa Cruz,62,Market,Receipt,10
+197,Migo Santos,54,Sari-sari Store,Receipt,10
+198,Berto Dela Cruz,39,Sari-sari Store,Fingerprint,6
+199,Carlo Castillo,18,School,CCTV,5
+200,Cora Navarro,18,Sari-sari Store,Mango Peel,9
+201,Berto Reyes,54,Rice Field,Receipt,3
+202,Pedro Salazar,18,Church,Footprint,6
+203,Juan Flores,65,Rice Field,Footprint,2
+204,Rico Dela Cruz,34,Rice Field,Mango Peel,5
+205,Juan Mendoza,60,School,Witness Report,3
+206,Dante Pascual,23,Plaza,Fingerprint,1
+207,Irene Santos,37,Sari-sari Store,Footprint,4
+208,Maria Cruz,20,Church,Mango Peel,5
+209,Mark Reyes,23,Sari-sari Store,Muddy Boots,10
+210,Rey Soriano,28,Barangay Hall,Witness Report,6
+211,Sandro Aquino,45,Basketball Court,Witness Report,7
+212,Migo Villanueva,77,Church,Fingerprint,4
+213,Pedro Salazar,15,Plaza,Fingerprint,1
+214,Carlo Mercado,61,Church,Muddy Boots,8
+215,Grace Ramos,27,Plaza,Receipt,2
+216,Cora Castillo,59,Market,Torn Cloth,7
+217,Liza Flores,45,Pier,Muddy Boots,3
+218,Sandro Castillo,38,Pier,Torn Cloth,1
+219,Grace Navarro,36,Rice Field,Receipt,9
+220,Rico Castillo,32,Plaza,Mango Peel,1
+221,Mark Flores,30,Sari-sari Store,CCTV,4
+222,Ferdie Ramos,69,Basketball Court,Receipt,5
+223,Dante Pascual,28,Basketball Court,Witness Report,1
+224,Jose Domingo,65,Carinderia,Footprint,6
+225,Nico Navarro,72,Pier,Footprint,10
+226,Bea Mendoza,23,School,Torn Cloth,9
+227,Berto Villanueva,18,Barangay Hall,Muddy Boots,10
+228,Reynaldo Castillo,72,Market,Witness Report,3
+229,Juan Ramos,71,Basketball Court,Receipt,1
+230,Migo Flores,44,Barangay Hall,Receipt,2
+231,Nico Soriano,55,Carinderia,Torn Cloth,2
+232,Sandro Valdez,72,Church,Mango Peel,4
+233,Ramon Valdez,37,Carinderia,CCTV,1
+234,Dante Mendoza,31,Barangay Hall,Torn Cloth,3
+235,Mark Castillo,68,Rice Field,Footprint,4
+236,Rey Garcia,64,Barangay Hall,Fingerprint,1
+237,Migo Ramos,43,Plaza,Footprint,7
+238,Jolo Mendoza,51,Sari-sari Store,Receipt,4
+239,Jolo Torres,40,Barangay Hall,Fingerprint,2
+240,Tessa Dela Cruz,56,Plaza,Mango Peel,8
+241,Lito Mercado,47,Plaza,Witness Report,1
+242,Bea Castillo,23,Rice Field,Muddy Boots,1
+243,Rey Castillo,56,Pier,Footprint,2
+244,Nico Pascual,43,Sari-sari Store,Witness Report,5
+245,Rey Ramos,73,Market,Receipt,3
+246,Grace Mercado,25,Rice Field,Receipt,9
+247,Ferdie Flores,42,Plaza,Fingerprint,8
+248,Berto Aquino,16,Rice Field,Torn Cloth,8
+249,Berto Villanueva,22,Market,CCTV,2
+250,Carlo Bautista,79,Sari-sari Store,Footprint,3
+251,Pedro Cruz,25,Church,Witness Report,3
+252,Ramon Cruz,76,Rice Field,Witness Report,10
+253,Cora Flores,39,Church,Witness Report,5
+254,Ramon Reyes,56,Sari-sari Store,Muddy Boots,2
+255,Liza Mendoza,66,Carinderia,Witness Report,9
+256,Irene Soriano,22,Carinderia,Fingerprint,3
+257,Dante Bautista,39,Sari-sari Store,Receipt,1
+258,Celia Reyes,66,Barangay Hall,Muddy Boots,10
+259,Ana Pascual,80,Plaza,CCTV,4
+260,Andres Garcia,61,Sari-sari Store,Receipt,7
+261,Irene Reyes,75,Sari-sari Store,Fingerprint,6
+262,Pedro Mendoza,45,Market,Muddy Boots,3
+263,Jolo Mendoza,28,Basketball Court,Mango Peel,9
+264,Cora Villanueva,61,Sari-sari Store,Receipt,5
+265,Maria Torres,74,School,Mango Peel,5
+266,Dante Cruz,43,Market,Fingerprint,5
+267,Pedro Navarro,29,Barangay Hall,Mango Peel,6
+268,Carlo Domingo,36,Sari-sari Store,Torn Cloth,8
+269,Lito Salazar,53,Church,Mango Peel,2
+270,Lito Ramos,22,Plaza,Mango Peel,6
+271,Berto Reyes,21,Sari-sari Store,Mango Peel,4
+272,Ramon Dela Cruz,72,Sari-sari Store,CCTV,9
+273,Mark Villanueva,63,Pier,Footprint,8
+274,Nico Cruz,28,Rice Field,Muddy Boots,1
+275,Pedro Flores,57,Rice Field,CCTV,9
+276,Maria Valdez,37,Carinderia,Muddy Boots,7
+277,Grace Cruz,18,Carinderia,Muddy Boots,4
+278,Juan Valdez,28,Basketball Court,Witness Report,3
+279,Luz Flores,68,Basketball Court,Torn Cloth,3
+280,Bea Domingo,49,Barangay Hall,Witness Report,3
+281,Mark Aquino,48,Barangay Hall,Mango Peel,8
+282,Tessa Reyes,55,Basketball Court,Torn Cloth,8
+283,Juan Valdez,61,Church,Fingerprint,5
+284,Rey Garcia,71,Barangay Hall,Fingerprint,1
+285,Nena Ramos,32,Plaza,Fingerprint,6
+286,Juan Soriano,60,School,Fingerprint,1
+287,Migo Soriano,61,Market,Muddy Boots,2
+288,Pedro Garcia,45,Sari-sari Store,Receipt,8
+289,Carlo Salazar,79,Market,Muddy Boots,6
+290,Rey Aquino,49,Market,CCTV,4
+291,Bea Mercado,30,School,Footprint,1
+292,Rico Salazar,31,Basketball Court,Torn Cloth,3
+293,Celia Bautista,47,Carinderia,Muddy Boots,10
+294,Carlo Mercado,45,Sari-sari Store,Fingerprint,1
+295,Berto Garcia,32,Market,Torn Cloth,3
+296,Mark Bautista,49,Basketball Court,Torn Cloth,10
+297,Irene Valdez,53,Pier,Witness Report,8
+298,Ana Dela Cruz,76,Pier,Mango Peel,5
+299,Tessa Ramos,44,Church,Muddy Boots,1
+300,Dante Garcia,56,Rice Field,Torn Cloth,3
+301,Tessa Domingo,75,Basketball Court,Witness Report,4
+302,Rico Villanueva,44,Rice Field,Witness Report,2
+303,Carlo Cruz,38,Plaza,Fingerprint,2
+304,Andres Valdez,44,Rice Field,Fingerprint,6
+305,Carlo Castillo,44,Barangay Hall,Mango Peel,7
+306,Pedro Bautista,30,Barangay Hall,Footprint,10
+307,Berto Flores,16,Sari-sari Store,Footprint,2
+308,Luz Bautista,67,Pier,Footprint,7
+309,Liza Navarro,64,School,Receipt,1
+310,Migo Garcia,66,Sari-sari Store,Torn Cloth,5
+311,Grace Aquino,58,Church,Witness Report,6
+312,Liza Valdez,27,Rice Field,Muddy Boots,1
+313,Dante Dela Cruz,23,Barangay Hall,Footprint,10
+314,Bea Domingo,28,Pier,CCTV,6
+315,Migo Valdez,76,Pier,Mango Peel,6
+316,Carlo Santos,38,School,Footprint,6
+317,Juan Villanueva,15,Rice Field,Muddy Boots,9
+318,Juan Salazar,49,Plaza,Receipt,1
+319,Celia Salazar,21,Market,Witness Report,3
+320,Pedro Santos,49,Barangay Hall,CCTV,10
+321,Berto Pascual,22,Church,Fingerprint,1
+322,Juan Valdez,69,Barangay Hall,Witness Report,10
+323,Reyes Bautista,43,Church,Fingerprint,8
+324,Ramon Villanueva,24,Barangay Hall,Muddy Boots,2
+325,Bea Ramos,26,Sari-sari Store,Receipt,5
+326,Maria Aquino,73,School,Witness Report,5
+327,Lito Castillo,61,Rice Field,Footprint,6
+328,Reynaldo Ramos,71,Carinderia,Muddy Boots,8
+329,Sandro Mendoza,64,Sari-sari Store,Torn Cloth,10
+330,Pedro Torres,53,School,Muddy Boots,8
+331,Reyes Castillo,37,Church,Receipt,9
+332,Juan Ramos,29,School,Receipt,5
+333,Rey Pascual,67,Basketball Court,Fingerprint,6
+334,Luz Bautista,71,Barangay Hall,CCTV,9
+335,Irene Salazar,68,Church,CCTV,5
+336,Tessa Santos,17,Carinderia,Fingerprint,8
+337,Juan Valdez,26,Plaza,Receipt,6
+338,Nena Aquino,37,Rice Field,CCTV,9
+339,Nico Santos,64,Plaza,Witness Report,8
+340,Dante Aquino,43,Carinderia,Witness Report,10
+341,Ferdie Villanueva,16,Rice Field,Fingerprint,5
+342,Carlo Flores,28,Sari-sari Store,Muddy Boots,5
+343,Pedro Domingo,24,Pier,Torn Cloth,7
+344,Bea Soriano,46,Sari-sari Store,Mango Peel,7
+345,Rey Mendoza,31,Church,Fingerprint,5
+346,Carlo Torres,32,Basketball Court,Receipt,6
+347,Rey Domingo,60,School,Receipt,2
+348,Lito Domingo,58,Rice Field,Fingerprint,10
+349,Maria Ramos,40,Barangay Hall,Torn Cloth,6
+350,Sandro Soriano,60,Barangay Hall,Muddy Boots,2
+351,Cora Navarro,18,Basketball Court,Witness Report,4
+352,Reynaldo Villanueva,64,Pier,Mango Peel,2
+353,Maria Mercado,19,Sari-sari Store,Torn Cloth,4
+354,Liza Mendoza,16,Carinderia,Receipt,4
+355,Rey Aquino,77,Barangay Hall,Mango Peel,4
+356,Celia Mendoza,57,Basketball Court,Mango Peel,3
+357,Lito Pascual,60,School,Footprint,4
+358,Sandro Soriano,63,Plaza,Footprint,4
+359,Jolo Ramos,43,School,Witness Report,7
+360,Berto Reyes,37,Sari-sari Store,CCTV,4
+361,Carlo Reyes,69,School,Muddy Boots,10
+362,Andres Mendoza,69,Market,Footprint,7
+363,Celia Garcia,59,Market,Fingerprint,9
+364,Sandro Soriano,41,Barangay Hall,Fingerprint,9
+365,Lito Santos,63,Barangay Hall,CCTV,9
+366,Rey Santos,24,School,CCTV,4
+367,Grace Aquino,59,School,Footprint,2
+368,Lito Ramos,61,Pier,Witness Report,9
+369,Carlo Reyes,59,Pier,Footprint,5
+370,Rico Flores,19,Barangay Hall,Muddy Boots,3
+371,Lito Flores,40,Market,Fingerprint,10
+372,Nico Bautista,49,Market,Fingerprint,9
+373,Tessa Pascual,60,Church,Torn Cloth,8
+374,Pedro Castillo,30,Market,Torn Cloth,6
+375,Irene Navarro,64,Sari-sari Store,Muddy Boots,8
+376,Cora Santos,51,Market,Muddy Boots,1
+377,Pedro Garcia,64,Market,Footprint,5
+378,Jolo Navarro,65,Pier,Fingerprint,10
+379,Jolo Villanueva,34,Rice Field,Witness Report,3
+380,Grace Aquino,53,Plaza,Witness Report,2
+381,Mark Cruz,26,Sari-sari Store,Mango Peel,6
+382,Cora Pascual,63,Church,Witness Report,5
+383,Ferdie Cruz,41,Rice Field,Muddy Boots,6
+384,Andres Santos,54,Barangay Hall,Muddy Boots,2
+385,Rey Cruz,18,Rice Field,Fingerprint,1
+386,Rico Domingo,32,Basketball Court,Witness Report,1
+387,Celia Soriano,72,Rice Field,Mango Peel,3
+388,Jolo Castillo,34,Church,Receipt,6
+389,Nena Pascual,61,Sari-sari Store,Torn Cloth,10
+390,Carlo Villanueva,35,Church,Muddy Boots,2
+391,Cora Pascual,28,Church,Footprint,9
+392,Berto Dela Cruz,73,Carinderia,Muddy Boots,9
+393,Berto Valdez,61,Pier,Fingerprint,9
+394,Carlo Navarro,39,Market,Mango Peel,10
+395,Ana Navarro,48,Basketball Court,Muddy Boots,6
+396,Liza Santos,80,Rice Field,Fingerprint,1
+397,Jolo Valdez,57,Church,Receipt,8
+398,Jolo Cruz,53,School,Receipt,8
+399,Mark Navarro,43,Market,Torn Cloth,5
+400,Irene Domingo,20,Sari-sari Store,CCTV,5
+401,Berto Reyes,79,Sari-sari Store,Witness Report,2
+402,Jolo Soriano,15,Church,Mango Peel,9
+403,Juan Valdez,59,Basketball Court,Muddy Boots,1
+404,Maria Castillo,35,Market,Muddy Boots,3
+405,Mark Pascual,30,Sari-sari Store,Muddy Boots,3
+406,Migo Mercado,74,Pier,Fingerprint,9
+407,Liza Valdez,25,Carinderia,Mango Peel,3
+408,Berto Dela Cruz,35,Carinderia,Witness Report,4
+409,Maria Navarro,47,Basketball Court,Mango Peel,7
+410,Luz Aquino,67,Barangay Hall,Torn Cloth,5
+411,Dante Soriano,52,Church,Receipt,6
+412,Carlo Castillo,33,Pier,Footprint,9
+413,Cora Pascual,46,Market,Footprint,1
+414,Reyes Navarro,78,Church,Muddy Boots,3
+415,Ramon Torres,80,Sari-sari Store,Fingerprint,2
+416,Nena Salazar,53,Barangay Hall,Muddy Boots,7
+417,Mark Mercado,35,Church,Mango Peel,5
+418,Reyes Cruz,18,Pier,Muddy Boots,6
+419,Pedro Santos,50,School,Witness Report,8
+420,Maria Aquino,48,School,Footprint,4
+421,Rico Valdez,49,Pier,CCTV,6
+422,Dante Reyes,71,Carinderia,Receipt,6
+423,Dante Villanueva,65,Barangay Hall,Footprint,4
+424,Mark Torres,58,Pier,Muddy Boots,8
+425,Ferdie Pascual,34,Basketball Court,Witness Report,9
+426,Nico Navarro,65,Carinderia,Footprint,8
+427,Lito Cruz,32,Pier,Footprint,5
+428,Jolo Valdez,61,Sari-sari Store,Witness Report,2
+429,Sandro Dela Cruz,16,Plaza,CCTV,3
+430,Reyes Garcia,38,Basketball Court,CCTV,10
+431,Ana Mendoza,74,Pier,Torn Cloth,5
+432,Pedro Dela Cruz,27,Rice Field,Witness Report,8
+433,Berto Domingo,24,Rice Field,Torn Cloth,2
+434,Lito Mendoza,46,Barangay Hall,Fingerprint,7
+435,Bea Navarro,22,School,Muddy Boots,4
+436,Andres Mercado,55,Rice Field,Fingerprint,5
+437,Irene Dela Cruz,18,School,Receipt,3
+438,Reynaldo Cruz,66,Basketball Court,Receipt,2
+439,Irene Ramos,77,Market,Mango Peel,7
+440,Migo Valdez,34,Church,Footprint,5
+441,Rico Bautista,52,School,Receipt,10
+442,Rey Reyes,19,Market,CCTV,9
+443,Reyes Aquino,80,School,Receipt,9
+444,Reynaldo Aquino,37,Market,Fingerprint,10
+445,Irene Dela Cruz,54,Plaza,Muddy Boots,3
+446,Mark Torres,65,Church,Footprint,8
+447,Luz Cruz,79,Sari-sari Store,Witness Report,2
+448,Cora Villanueva,77,Carinderia,Muddy Boots,10
+449,Celia Soriano,55,Church,Torn Cloth,3
+450,Berto Castillo,64,Barangay Hall,Witness Report,6
+451,Jolo Dela Cruz,16,Market,Mango Peel,8
+452,Reynaldo Castillo,59,Carinderia,Receipt,4
+453,Lito Castillo,36,Basketball Court,Mango Peel,2
+454,Ramon Ramos,73,Market,Witness Report,3
+455,Sandro Salazar,30,Basketball Court,Receipt,3
+456,Berto Castillo,62,Market,Muddy Boots,5
+457,Cora Valdez,44,Barangay Hall,Torn Cloth,3
+458,Ramon Pascual,73,Plaza,Fingerprint,4
+459,Ramon Flores,53,Rice Field,Footprint,9
+460,Berto Pascual,30,Market,Footprint,7
+461,Grace Pascual,57,Sari-sari Store,Witness Report,5
+462,Jolo Bautista,69,Carinderia,Fingerprint,8
+463,Reynaldo Mendoza,50,Pier,Torn Cloth,1
+464,Nico Ramos,24,Carinderia,Receipt,4
+465,Liza Cruz,65,Market,CCTV,9
+466,Lito Navarro,56,Market,Mango Peel,10
+467,Ferdie Dela Cruz,39,School,Muddy Boots,8
+468,Maria Torres,66,Basketball Court,Fingerprint,1
+469,Pedro Dela Cruz,80,Carinderia,Witness Report,3
+470,Rey Villanueva,36,Pier,CCTV,6
+471,Grace Mercado,24,Pier,Torn Cloth,5
+472,Carlo Mercado,31,Plaza,Torn Cloth,10
+473,Nena Castillo,39,Rice Field,Torn Cloth,7
+474,Ana Valdez,17,Basketball Court,Fingerprint,3
+475,Mark Villanueva,33,Sari-sari Store,Muddy Boots,6
+476,Migo Pascual,71,Carinderia,CCTV,5
+477,Jolo Valdez,66,Barangay Hall,Fingerprint,3
+478,Sandro Villanueva,64,Carinderia,Receipt,4
+479,Cora Castillo,65,Market,Receipt,4
+480,Irene Santos,29,School,Muddy Boots,2
+481,Rico Garcia,62,Carinderia,Receipt,1
+482,Luz Castillo,50,Barangay Hall,Torn Cloth,2
+483,Carlo Reyes,30,School,CCTV,4
+484,Ramon Flores,33,Plaza,Witness Report,4
+485,Ferdie Soriano,48,Market,Footprint,5
+486,Lito Bautista,35,Church,Witness Report,4
+487,Nena Aquino,53,Pier,Muddy Boots,1
+488,Celia Reyes,51,Sari-sari Store,CCTV,9
+489,Pedro Mendoza,73,Carinderia,CCTV,2
+490,Dante Salazar,67,Carinderia,Torn Cloth,9
+491,Berto Villanueva,73,Church,Footprint,8
+492,Nico Domingo,39,Rice Field,Footprint,5
+493,Luz Castillo,33,Plaza,Muddy Boots,3
+494,Jose Pascual,51,Plaza,Footprint,10
+495,Rey Reyes,20,Market,Witness Report,2
+496,Jolo Villanueva,47,School,Mango Peel,1
+497,Cora Bautista,32,Barangay Hall,Muddy Boots,5
+498,Dante Castillo,45,School,Muddy Boots,7
+499,Andres Soriano,23,Basketball Court,Witness Report,9
+500,Carlo Aquino,48,Rice Field,CCTV,5
+501,Nena Mercado,25,Plaza,CCTV,6
+502,Sandro Garcia,68,Pier,Witness Report,2
+503,Berto Mercado,48,Basketball Court,CCTV,9
+504,Tessa Mercado,39,Market,Torn Cloth,6
+505,Maria Salazar,29,Plaza,Torn Cloth,8
+506,Berto Navarro,71,Plaza,Witness Report,3
+507,Cora Pascual,68,Market,Muddy Boots,7
+508,Ferdie Bautista,39,Sari-sari Store,Torn Cloth,6
+509,Rico Santos,50,School,Torn Cloth,5
+510,Juan Garcia,60,Carinderia,Footprint,1
+511,Reynaldo Aquino,52,Pier,Witness Report,10
+512,Reyes Ramos,49,Plaza,Torn Cloth,6
+513,Sandro Valdez,50,Basketball Court,Muddy Boots,2
+514,Bea Flores,40,Church,Muddy Boots,2
+515,Rey Mendoza,70,Carinderia,Torn Cloth,9
+516,Nena Torres,48,Church,Muddy Boots,7
+517,Bea Mendoza,40,Rice Field,Receipt,10
+518,Sandro Domingo,28,Barangay Hall,Witness Report,7
+519,Ramon Aquino,65,Carinderia,Receipt,7
+520,Juan Soriano,23,School,Receipt,5
+521,Luz Pascual,74,Market,Receipt,9
+522,Ana Soriano,59,Rice Field,Fingerprint,8
+523,Carlo Domingo,63,Market,Receipt,5
+524,Migo Castillo,46,Sari-sari Store,Receipt,4
+525,Andres Garcia,69,School,CCTV,5
+526,Celia Cruz,24,Market,Receipt,3
+527,Rico Garcia,24,Barangay Hall,Mango Peel,10
+528,Cora Salazar,40,School,Witness Report,4
+529,Tessa Aquino,15,Basketball Court,Torn Cloth,9
+530,Mark Domingo,51,Sari-sari Store,CCTV,6
+531,Ana Santos,77,School,Fingerprint,7
+532,Carlo Ramos,55,School,Footprint,8
+533,Andres Salazar,63,Basketball Court,Fingerprint,2
+534,Reynaldo Castillo,21,Sari-sari Store,Muddy Boots,9
+535,Nena Navarro,37,Barangay Hall,Fingerprint,6
+536,Reyes Salazar,49,Barangay Hall,Receipt,1
+537,Berto Flores,64,Church,Footprint,6
+538,Liza Domingo,22,Pier,Footprint,7
+539,Celia Villanueva,19,Plaza,CCTV,2
+540,Cora Torres,31,Basketball Court,Torn Cloth,7
+541,Jose Torres,79,Sari-sari Store,Mango Peel,1
+542,Irene Domingo,23,Pier,Fingerprint,10
+543,Lito Garcia,76,Rice Field,Witness Report,4
+544,Celia Flores,50,Sari-sari Store,Receipt,4
+545,Jose Navarro,15,Rice Field,Footprint,3
+546,Reyes Navarro,62,Market,Mango Peel,5
+547,Irene Dela Cruz,70,Market,Footprint,7
+548,Reyes Flores,70,Market,Torn Cloth,2
+549,Tessa Garcia,73,Market,Muddy Boots,1
+550,Reynaldo Valdez,46,Barangay Hall,Mango Peel,3
+551,Mark Navarro,50,Pier,Fingerprint,2
+552,Dante Bautista,18,Carinderia,CCTV,1
+553,Celia Flores,43,Pier,Muddy Boots,1
+554,Ana Dela Cruz,35,Plaza,CCTV,3
+555,Carlo Valdez,65,Rice Field,Muddy Boots,5
+556,Liza Navarro,15,Sari-sari Store,Witness Report,7
+557,Irene Bautista,51,Carinderia,Receipt,5
+558,Ana Villanueva,64,Basketball Court,Footprint,7
+559,Dante Villanueva,46,Carinderia,Muddy Boots,8
+560,Ferdie Garcia,45,Carinderia,Muddy Boots,8
+561,Nico Cruz,19,Church,CCTV,9
+562,Ferdie Navarro,61,Barangay Hall,Receipt,6
+563,Jolo Aquino,57,School,Fingerprint,1
+564,Nico Navarro,30,Barangay Hall,Receipt,4
+565,Jolo Reyes,46,Sari-sari Store,Footprint,8
+566,Celia Mendoza,80,Pier,Torn Cloth,7
+567,Jose Reyes,46,Basketball Court,Footprint,1
+568,Ferdie Cruz,73,Basketball Court,Footprint,9
+569,Maria Flores,40,School,Witness Report,4
+570,Pedro Pascual,22,School,Footprint,3
+571,Andres Mercado,33,School,CCTV,10
+572,Maria Villanueva,20,Carinderia,Witness Report,3
+573,Tessa Castillo,62,Church,Receipt,7
+574,Berto Castillo,69,School,Mango Peel,10
+575,Nena Valdez,75,Church,Torn Cloth,4
+576,Ferdie Dela Cruz,30,School,Muddy Boots,3
+577,Celia Dela Cruz,74,Market,Fingerprint,9
+578,Nico Bautista,61,Sari-sari Store,Mango Peel,2
+579,Andres Salazar,22,Church,CCTV,7
+580,Ferdie Santos,24,Barangay Hall,Footprint,5
+581,Pedro Cruz,78,Basketball Court,Mango Peel,2
+582,Pedro Santos,27,Barangay Hall,Mango Peel,1
+583,Cora Dela Cruz,16,Basketball Court,Mango Peel,8
+584,Jose Reyes,23,Plaza,Witness Report,10
+585,Dante Flores,48,Plaza,Mango Peel,4
+586,Luz Garcia,46,Market,Muddy Boots,1
+587,Bea Soriano,69,Plaza,Mango Peel,1
+588,Juan Reyes,59,Basketball Court,Receipt,1
+589,Nico Dela Cruz,68,Pier,Witness Report,10
+590,Jolo Dela Cruz,34,Plaza,Muddy Boots,10
+591,Ana Reyes,23,Pier,Muddy Boots,9
+592,Maria Torres,47,Barangay Hall,Muddy Boots,9
+593,Irene Villanueva,54,Rice Field,Mango Peel,5
+594,Ramon Garcia,78,Market,Footprint,3
+595,Rey Valdez,70,Sari-sari Store,Fingerprint,7
+596,Mark Garcia,19,Church,Torn Cloth,9
+597,Nico Bautista,19,Rice Field,Footprint,9
+598,Juan Garcia,44,Barangay Hall,Fingerprint,7
+599,Berto Ramos,49,Sari-sari Store,CCTV,3
+600,Dante Pascual,63,Pier,CCTV,8
+601,Berto Mendoza,21,Market,Witness Report,8
+602,Migo Cruz,36,Barangay Hall,Witness Report,6
+603,Cora Cruz,37,Rice Field,Fingerprint,1
+604,Ramon Bautista,56,Carinderia,Fingerprint,2
+605,Reynaldo Garcia,47,Market,Fingerprint,5
+606,Mark Mercado,73,Sari-sari Store,Witness Report,1
+607,Andres Mendoza,76,Market,CCTV,3
+608,Grace Flores,45,Basketball Court,Footprint,6
+609,Liza Garcia,15,Carinderia,Mango Peel,8
+610,Cora Soriano,35,Church,CCTV,3
+611,Ferdie Torres,39,Plaza,Torn Cloth,6
+612,Bea Castillo,68,Basketball Court,Footprint,1
+613,Jose Navarro,57,Carinderia,Fingerprint,10
+614,Sandro Castillo,50,Sari-sari Store,Fingerprint,3
+615,Irene Salazar,29,Plaza,Muddy Boots,4
+616,Maria Domingo,70,Pier,Muddy Boots,5
+617,Celia Ramos,64,Market,Receipt,9
+618,Nico Salazar,72,Basketball Court,Mango Peel,7
+619,Bea Garcia,31,Pier,Receipt,6
+620,Rey Mendoza,36,Rice Field,Footprint,4
+621,Maria Soriano,54,Basketball Court,Footprint,4
+622,Nena Pascual,50,Barangay Hall,CCTV,6
+623,Lito Villanueva,22,Basketball Court,CCTV,8
+624,Ramon Flores,58,Plaza,Mango Peel,6
+625,Tessa Flores,40,Church,Witness Report,3
+626,Rico Villanueva,68,Rice Field,CCTV,5
+627,Maria Bautista,61,Church,Footprint,3
+628,Mark Pascual,20,Carinderia,Witness Report,1
+629,Tessa Flores,74,Pier,Receipt,4
+630,Liza Ramos,63,Church,Muddy Boots,8
+631,Carlo Bautista,36,Rice Field,Fingerprint,10
+632,Bea Mercado,51,Church,Fingerprint,10
+633,Carlo Reyes,29,Barangay Hall,Footprint,4
+634,Carlo Pascual,15,School,Muddy Boots,1
+635,Bea Pascual,25,Church,Receipt,1
+636,Cora Cruz,63,Carinderia,Muddy Boots,1
+637,Cora Valdez,60,Carinderia,CCTV,10
+638,Lito Mendoza,63,Barangay Hall,Witness Report,4
+639,Migo Domingo,51,Carinderia,CCTV,9
+640,Carlo Castillo,25,School,CCTV,4
+641,Maria Domingo,48,Barangay Hall,Witness Report,3
+642,Berto Cruz,40,Basketball Court,Fingerprint,3
+643,Grace Mendoza,31,Rice Field,Fingerprint,4
+644,Ferdie Santos,38,Barangay Hall,Fingerprint,10
+645,Liza Mendoza,79,Carinderia,Torn Cloth,3
+646,Lito Ramos,75,Market,Torn Cloth,2
+647,Tessa Pascual,79,Market,Receipt,1
+648,Juan Domingo,45,Barangay Hall,Mango Peel,1
+649,Cora Torres,33,School,Fingerprint,3
+650,Tessa Mendoza,21,School,Footprint,5
+651,Juan Domingo,39,School,Witness Report,10
+652,Irene Bautista,56,School,CCTV,6
+653,Reynaldo Castillo,80,Basketball Court,Fingerprint,1
+654,Reyes Garcia,74,Basketball Court,Footprint,5
+655,Reyes Navarro,22,Basketball Court,Footprint,10
+656,Andres Valdez,74,Carinderia,CCTV,6
+657,Maria Santos,61,Sari-sari Store,Witness Report,5
+658,Dante Villanueva,65,Rice Field,Torn Cloth,10
+659,Grace Ramos,71,School,Torn Cloth,5
+660,Dante Domingo,31,Market,Receipt,8
+661,Rico Salazar,19,Sari-sari Store,Muddy Boots,5
+662,Cora Mercado,78,Market,Footprint,8
+663,Jolo Navarro,64,Carinderia,CCTV,9
+664,Jolo Soriano,33,Barangay Hall,Witness Report,3
+665,Berto Flores,71,Market,Receipt,5
+666,Dante Domingo,24,Sari-sari Store,Witness Report,9
+667,Reynaldo Cruz,17,Plaza,Footprint,5
+668,Mark Salazar,65,Church,Muddy Boots,8
+669,Grace Santos,46,Market,Torn Cloth,10
+670,Carlo Soriano,55,Sari-sari Store,Witness Report,2
+671,Celia Garcia,66,Barangay Hall,Footprint,7
+672,Luz Villanueva,40,Sari-sari Store,Fingerprint,9
+673,Luz Castillo,60,Plaza,Mango Peel,9
+674,Ramon Soriano,23,Rice Field,Muddy Boots,9
+675,Maria Valdez,67,Basketball Court,Mango Peel,8
+676,Juan Dela Cruz,16,Plaza,Footprint,6
+677,Celia Salazar,60,Pier,Mango Peel,7
+678,Tessa Bautista,34,Basketball Court,CCTV,1
+679,Reynaldo Navarro,74,Rice Field,Footprint,7
+680,Bea Cruz,32,Sari-sari Store,Footprint,1
+681,Nena Domingo,71,Rice Field,Torn Cloth,10
+682,Nico Castillo,20,Plaza,Receipt,8
+683,Mark Mercado,50,Market,Witness Report,7
+684,Carlo Ramos,48,Market,Fingerprint,7
+685,Berto Ramos,16,Church,Mango Peel,4
+686,Luz Villanueva,72,Basketball Court,Receipt,4
+687,Ramon Pascual,50,Pier,Footprint,9
+688,Nena Navarro,54,Basketball Court,Muddy Boots,2
+689,Migo Torres,19,Carinderia,Receipt,2
+690,Bea Bautista,16,Basketball Court,Torn Cloth,4
+691,Nena Flores,71,Barangay Hall,Witness Report,5
+692,Juan Flores,68,Plaza,Muddy Boots,3
+693,Nena Flores,62,Carinderia,Footprint,7
+694,Rey Soriano,53,Plaza,Fingerprint,5
+695,Celia Salazar,51,Church,Muddy Boots,9
+696,Ana Pascual,17,Plaza,Muddy Boots,1
+697,Jolo Pascual,29,Church,Fingerprint,3
+698,Grace Reyes,61,Plaza,Fingerprint,7
+699,Andres Castillo,37,Sari-sari Store,CCTV,10
+700,Irene Ramos,80,Church,Fingerprint,6
+701,Carlo Pascual,67,Rice Field,Footprint,2
+702,Dante Santos,23,Rice Field,Witness Report,2
+703,Juan Reyes,39,Sari-sari Store,Mango Peel,4
+704,Andres Flores,21,Basketball Court,Witness Report,4
+705,Berto Garcia,64,Basketball Court,Muddy Boots,6
+706,Jose Cruz,42,Plaza,Footprint,2
+707,Migo Navarro,73,Barangay Hall,Fingerprint,9
+708,Reynaldo Bautista,73,School,Receipt,3
+709,Grace Dela Cruz,47,Barangay Hall,Mango Peel,1
+710,Ferdie Valdez,59,Sari-sari Store,Muddy Boots,5
+711,Pedro Villanueva,19,School,Mango Peel,9
+712,Maria Valdez,78,Pier,Torn Cloth,3
+713,Ramon Santos,18,Market,Footprint,3
+714,Ramon Salazar,45,Sari-sari Store,CCTV,9
+715,Lito Villanueva,79,Basketball Court,Witness Report,6
+716,Mark Valdez,31,Market,Fingerprint,1
+717,Ramon Valdez,62,School,Footprint,2
+718,Lito Villanueva,44,Pier,Footprint,5
+719,Ferdie Valdez,75,Plaza,Torn Cloth,8
+720,Luz Pascual,40,Sari-sari Store,Receipt,6
+721,Bea Domingo,15,Basketball Court,Muddy Boots,10
+722,Sandro Santos,49,Basketball Court,Receipt,1
+723,Ferdie Bautista,53,Market,Muddy Boots,8
+724,Nena Reyes,48,Market,Fingerprint,10
+725,Berto Salazar,41,Market,Muddy Boots,7
+726,Liza Ramos,57,School,CCTV,8
+727,Reyes Mercado,69,Barangay Hall,Torn Cloth,7
+728,Nena Aquino,64,Sari-sari Store,Footprint,2
+729,Jolo Castillo,47,Basketball Court,Receipt,2
+730,Jolo Villanueva,78,Market,CCTV,1
+731,Irene Pascual,49,Church,CCTV,5
+732,Pedro Pascual,53,Sari-sari Store,CCTV,1
+733,Andres Soriano,19,Market,Footprint,4
+734,Ana Torres,39,Carinderia,Fingerprint,10
+735,Rico Soriano,58,Carinderia,Muddy Boots,4
+736,Sandro Aquino,54,Barangay Hall,Muddy Boots,6
+737,Carlo Valdez,32,School,Torn Cloth,3
+738,Andres Garcia,19,Plaza,Witness Report,1
+739,Rey Castillo,46,Carinderia,Receipt,7
+740,Cora Garcia,77,School,Torn Cloth,3
+741,Ramon Aquino,26,Rice Field,Fingerprint,7
+742,Juan Bautista,22,Plaza,Footprint,1
+743,Andres Santos,27,Plaza,Receipt,8
+744,Migo Valdez,25,Plaza,Mango Peel,2
+745,Tessa Garcia,20,Basketball Court,Mango Peel,2
+746,Carlo Pascual,52,Pier,Fingerprint,1
+747,Grace Salazar,38,Rice Field,Fingerprint,1
+748,Pedro Reyes,56,Plaza,Mango Peel,10
+749,Dante Dela Cruz,44,Market,Witness Report,10
+750,Celia Flores,16,School,Torn Cloth,6
+751,Jolo Flores,41,Church,Witness Report,2
+752,Ferdie Soriano,38,Market,Mango Peel,5
+753,Irene Mercado,15,Plaza,Witness Report,9
+754,Irene Cruz,26,Pier,Footprint,5
+755,Nico Pascual,16,Barangay Hall,Muddy Boots,6
+756,Mark Navarro,29,Pier,Fingerprint,1
+757,Reynaldo Flores,79,Plaza,CCTV,1
+758,Tessa Bautista,64,Pier,Witness Report,3
+759,Mark Flores,36,Sari-sari Store,Footprint,3
+760,Rico Castillo,44,Barangay Hall,Witness Report,1
+761,Jose Mercado,56,Sari-sari Store,CCTV,9
+762,Jose Cruz,35,Carinderia,Muddy Boots,4
+763,Sandro Mendoza,36,Plaza,Witness Report,9
+764,Jolo Dela Cruz,36,Barangay Hall,Muddy Boots,1
+765,Ferdie Garcia,50,Plaza,Muddy Boots,7
+766,Reyes Salazar,68,Pier,Fingerprint,1
+767,Cora Soriano,34,Basketball Court,Fingerprint,8
+768,Carlo Torres,73,Barangay Hall,Muddy Boots,1
+769,Ramon Salazar,20,Barangay Hall,Muddy Boots,4
+770,Jose Cruz,60,Sari-sari Store,Footprint,2
+771,Bea Flores,45,Barangay Hall,CCTV,1
+772,Sandro Salazar,66,Church,Witness Report,2
+773,Jolo Santos,55,Plaza,Witness Report,1
+774,Mark Santos,62,Rice Field,Footprint,1
+775,Dante Reyes,73,Church,Receipt,5
+776,Liza Reyes,71,Church,Footprint,5
+777,Cora Mendoza,45,Plaza,Witness Report,3
+778,Rico Navarro,35,Basketball Court,Witness Report,4
+779,Rey Mendoza,20,Basketball Court,Receipt,2
+780,Jolo Soriano,28,Church,Receipt,7
+781,Grace Flores,40,Plaza,Muddy Boots,3
+782,Ramon Salazar,33,Barangay Hall,CCTV,8
+783,Nena Domingo,45,Plaza,CCTV,1
+784,Maria Dela Cruz,38,School,Receipt,6
+785,Dante Salazar,75,Church,Witness Report,2
+786,Migo Garcia,37,Church,CCTV,10
+787,Ferdie Reyes,31,Rice Field,Muddy Boots,7
+788,Bea Mercado,71,School,Footprint,3
+789,Reynaldo Valdez,46,Church,Mango Peel,9
+790,Irene Torres,64,Barangay Hall,Muddy Boots,10
+791,Celia Dela Cruz,32,Sari-sari Store,Muddy Boots,6
+792,Andres Soriano,37,Carinderia,Mango Peel,8
+793,Lito Reyes,62,Sari-sari Store,Fingerprint,7
+794,Tessa Reyes,22,Carinderia,CCTV,1
+795,Ferdie Dela Cruz,22,Pier,Muddy Boots,7
+796,Nena Garcia,38,Pier,Witness Report,10
+797,Maria Ramos,52,Plaza,Muddy Boots,8
+798,Nena Dela Cruz,72,Plaza,Muddy Boots,10
+799,Carlo Castillo,59,School,Witness Report,9
+800,Irene Navarro,54,Rice Field,Mango Peel,9
+801,Dante Cruz,50,School,Receipt,5
+802,Juan Salazar,26,Sari-sari Store,Footprint,10
+803,Ferdie Santos,25,Church,Footprint,8
+804,Pedro Valdez,17,Sari-sari Store,Footprint,8
+805,Lito Reyes,36,School,Torn Cloth,3
+806,Luz Reyes,77,Barangay Hall,Receipt,8
+807,Carlo Torres,49,Sari-sari Store,Receipt,9
+808,Jolo Domingo,79,Basketball Court,Mango Peel,6
+809,Pedro Dela Cruz,34,Church,Mango Peel,2
+810,Sandro Mercado,65,Market,Mango Peel,5
+811,Ferdie Aquino,50,School,Torn Cloth,6
+812,Pedro Mercado,20,School,Fingerprint,10
+813,Reyes Villanueva,55,Church,Torn Cloth,9
+814,Rey Soriano,51,Basketball Court,Muddy Boots,1
+815,Andres Bautista,24,Pier,CCTV,8
+816,Nico Mercado,68,Market,Witness Report,8
+817,Grace Reyes,42,Pier,Torn Cloth,5
+818,Jolo Flores,55,Basketball Court,Witness Report,3
+819,Juan Villanueva,68,Barangay Hall,Fingerprint,6
+820,Irene Domingo,43,School,CCTV,8
+821,Rey Santos,44,Church,Torn Cloth,7
+822,Pedro Pascual,29,School,Footprint,4
+823,Sandro Santos,32,Pier,Fingerprint,3
+824,Cora Santos,56,Plaza,Muddy Boots,2
+825,Lito Cruz,37,School,Mango Peel,3
+826,Andres Navarro,74,Carinderia,Receipt,8
+827,Jolo Torres,71,Church,Fingerprint,3
+828,Irene Torres,31,Pier,Footprint,4
+829,Carlo Mendoza,50,Rice Field,CCTV,2
+830,Rey Garcia,45,Rice Field,Torn Cloth,10
+831,Bea Cruz,18,Carinderia,Witness Report,1
+832,Sandro Flores,68,Pier,CCTV,8
+833,Sandro Soriano,73,Church,Muddy Boots,10
+834,Ramon Salazar,27,Plaza,Torn Cloth,10
+835,Rey Garcia,78,School,Witness Report,5
+836,Andres Salazar,64,Sari-sari Store,Footprint,9
+837,Dante Garcia,75,Church,Torn Cloth,3
+838,Sandro Valdez,33,Rice Field,Muddy Boots,9
+839,Luz Domingo,68,Church,Muddy Boots,6
+840,Migo Torres,41,Basketball Court,Witness Report,4
+841,Maria Garcia,38,School,Witness Report,2
+842,Pedro Torres,38,Rice Field,Fingerprint,7
+843,Grace Mercado,56,Church,Footprint,8
+844,Bea Flores,78,School,Muddy Boots,10
+845,Ana Mercado,61,Carinderia,CCTV,1
+846,Liza Santos,38,Carinderia,Muddy Boots,1
+847,Bea Torres,25,Barangay Hall,CCTV,6
+848,Rey Ramos,37,Carinderia,Witness Report,10
+849,Jolo Ramos,62,Sari-sari Store,Receipt,8
+850,Ferdie Valdez,66,Basketball Court,Torn Cloth,6
+851,Lito Cruz,22,Church,CCTV,3
+852,Lito Flores,39,Pier,Mango Peel,2
+853,Nico Valdez,48,Pier,Fingerprint,9
+854,Reyes Soriano,59,School,Mango Peel,7
+855,Tessa Navarro,58,Pier,Footprint,4
+856,Rico Aquino,27,Basketball Court,Torn Cloth,6
+857,Tessa Aquino,49,Basketball Court,Footprint,8
+858,Ferdie Torres,67,Pier,Fingerprint,6
+859,Andres Salazar,65,School,Receipt,10
+860,Sandro Valdez,32,Pier,Receipt,8
+861,Berto Villanueva,48,School,Muddy Boots,2
+862,Rico Santos,20,Plaza,Torn Cloth,9
+863,Jose Reyes,45,Pier,Muddy Boots,9
+864,Jose Ramos,53,Carinderia,Mango Peel,10
+865,Grace Salazar,74,Basketball Court,Fingerprint,7
+866,Liza Garcia,35,Carinderia,Receipt,2
+867,Lito Salazar,32,Basketball Court,Witness Report,5
+868,Sandro Dela Cruz,29,Sari-sari Store,Muddy Boots,2
+869,Tessa Dela Cruz,15,Basketball Court,Muddy Boots,5
+870,Bea Cruz,19,Barangay Hall,Torn Cloth,3
+871,Ana Domingo,20,Carinderia,Mango Peel,1
+872,Reynaldo Reyes,29,Plaza,Torn Cloth,2
+873,Cora Pascual,80,Rice Field,Torn Cloth,2
+874,Sandro Villanueva,16,Church,Footprint,6
+875,Dante Aquino,64,Plaza,Muddy Boots,6
+876,Grace Garcia,17,Sari-sari Store,Footprint,2
+877,Cora Salazar,54,Market,Mango Peel,2
+878,Cora Villanueva,21,Pier,Fingerprint,2
+879,Tessa Mercado,56,Plaza,CCTV,2
+880,Dante Valdez,25,Barangay Hall,Mango Peel,10
+881,Liza Reyes,71,Market,Torn Cloth,9
+882,Bea Villanueva,20,Rice Field,Witness Report,10
+883,Luz Bautista,42,Market,Torn Cloth,4
+884,Ferdie Castillo,35,Church,Witness Report,1
+885,Berto Garcia,76,Rice Field,Torn Cloth,1
+886,Ana Bautista,51,Sari-sari Store,Footprint,7
+887,Liza Mercado,76,Barangay Hall,Fingerprint,7
+888,Tessa Aquino,60,Plaza,CCTV,6
+889,Ferdie Torres,37,Market,Mango Peel,5
+890,Berto Valdez,31,Rice Field,Footprint,6
+891,Mark Mendoza,64,Barangay Hall,Receipt,1
+892,Carlo Flores,78,Market,Muddy Boots,2
+893,Jose Domingo,68,Sari-sari Store,Witness Report,2
+894,Irene Navarro,58,Basketball Court,Footprint,10
+895,Lito Santos,51,Pier,Receipt,2
+896,Ferdie Santos,23,Church,CCTV,5
+897,Jolo Domingo,69,Rice Field,CCTV,10
+898,Nico Garcia,66,Rice Field,Receipt,5
+899,Maria Valdez,49,Barangay Hall,Witness Report,3
+900,Grace Cruz,62,Sari-sari Store,CCTV,7
+901,Ferdie Navarro,40,Church,Muddy Boots,2
+902,Ana Navarro,47,Plaza,Footprint,10
+903,Tessa Torres,56,Rice Field,Muddy Boots,3
+904,Jose Pascual,19,Basketball Court,Footprint,5
+905,Reyes Castillo,62,Pier,Fingerprint,5
+906,Ferdie Dela Cruz,77,Rice Field,Torn Cloth,6
+907,Maria Mendoza,61,Market,Witness Report,5
+908,Irene Valdez,58,Basketball Court,Torn Cloth,6
+909,Dante Reyes,60,Rice Field,Muddy Boots,7
+910,Celia Villanueva,28,Church,Witness Report,2
+911,Tessa Salazar,62,School,Mango Peel,9
+912,Ferdie Flores,32,Church,Torn Cloth,9
+913,Nico Domingo,57,Market,Muddy Boots,2
+914,Ana Garcia,66,Carinderia,Muddy Boots,2
+915,Bea Aquino,45,Carinderia,Footprint,7
+916,Luz Garcia,59,Carinderia,Fingerprint,7
+917,Carlo Flores,68,School,Witness Report,10
+918,Andres Mercado,75,Basketball Court,Mango Peel,10
+919,Nico Dela Cruz,49,Carinderia,Footprint,8
+920,Mark Valdez,73,Plaza,Mango Peel,5
+921,Juan Mercado,47,Pier,Footprint,2
+922,Migo Mendoza,71,Basketball Court,Receipt,5
+923,Ana Flores,63,Plaza,Muddy Boots,2
+924,Reynaldo Pascual,70,School,Muddy Boots,8
+925,Reyes Navarro,77,Carinderia,CCTV,7
+926,Berto Valdez,40,Pier,Witness Report,6
+927,Nena Castillo,67,Church,Receipt,5
+928,Jolo Castillo,72,Basketball Court,Muddy Boots,4
+929,Nico Dela Cruz,50,Church,Mango Peel,1
+930,Bea Reyes,30,Pier,Receipt,8
+931,Ana Flores,69,Church,Fingerprint,1
+932,Celia Villanueva,23,Market,Muddy Boots,7
+933,Tessa Aquino,48,Pier,Receipt,1
+934,Juan Mendoza,19,Carinderia,Receipt,7
+935,Tessa Cruz,32,School,Witness Report,4
+936,Migo Castillo,79,Sari-sari Store,Muddy Boots,10
+937,Rey Domingo,47,Basketball Court,Muddy Boots,4
+938,Ramon Valdez,33,Rice Field,Witness Report,6
+939,Rey Dela Cruz,23,Church,Footprint,4
+940,Juan Garcia,64,Plaza,Receipt,7
+941,Luz Garcia,16,Rice Field,Receipt,3
+942,Nico Valdez,37,School,Torn Cloth,10
+943,Reyes Cruz,72,Rice Field,CCTV,5
+944,Andres Valdez,33,Basketball Court,Footprint,6
+945,Ramon Soriano,48,Pier,Footprint,4
+946,Andres Navarro,62,Market,CCTV,10
+947,Nico Cruz,26,School,Fingerprint,10
+948,Luz Dela Cruz,79,Pier,Torn Cloth,3
+949,Reyes Domingo,32,Church,Receipt,10
+950,Jolo Bautista,75,Barangay Hall,Fingerprint,6
+951,Jose Bautista,57,Rice Field,CCTV,8
+952,Tessa Dela Cruz,35,Rice Field,CCTV,10
+953,Bea Reyes,53,Plaza,CCTV,9
+954,Dante Garcia,65,Barangay Hall,Torn Cloth,2
+955,Berto Salazar,44,Rice Field,Footprint,4
+956,Irene Bautista,54,Barangay Hall,Fingerprint,9
+957,Juan Navarro,71,Barangay Hall,Muddy Boots,10
+958,Juan Reyes,67,Barangay Hall,Muddy Boots,9
+959,Ramon Ramos,70,School,Mango Peel,7
+960,Lito Cruz,32,Church,Muddy Boots,5
+961,Jose Torres,76,Plaza,Mango Peel,8
+962,Pedro Flores,20,Barangay Hall,Mango Peel,10
+963,Celia Navarro,28,Church,Torn Cloth,5
+964,Sandro Bautista,18,Market,Mango Peel,1
+965,Andres Mercado,67,Rice Field,Footprint,6
+966,Ramon Soriano,21,Basketball Court,Fingerprint,3
+967,Andres Reyes,32,Sari-sari Store,Receipt,7
+968,Liza Salazar,24,Rice Field,Footprint,5
+969,Reynaldo Torres,77,Sari-sari Store,Fingerprint,10
+970,Grace Mercado,27,Carinderia,Muddy Boots,8
+971,Tessa Soriano,22,Carinderia,Mango Peel,2
+972,Pedro Mercado,21,Market,Fingerprint,2
+973,Lito Salazar,80,Rice Field,Mango Peel,8
+974,Liza Villanueva,74,Carinderia,Fingerprint,4
+975,Dante Santos,70,Pier,Fingerprint,3
+976,Nena Reyes,20,Plaza,CCTV,9
+977,Nena Domingo,21,Pier,CCTV,3
+978,Luz Bautista,48,Rice Field,Footprint,3
+979,Rico Torres,75,Market,Mango Peel,6
+980,Dante Flores,24,Carinderia,CCTV,5
+981,Tessa Navarro,74,Pier,Torn Cloth,2
+982,Bea Castillo,79,Basketball Court,Receipt,5
+983,Lito Soriano,68,Church,CCTV,6
+984,Ferdie Garcia,70,Market,Footprint,9
+985,Carlo Cruz,75,Rice Field,Witness Report,10
+986,Rey Villanueva,69,Plaza,Mango Peel,9
+987,Mark Garcia,33,Sari-sari Store,Witness Report,2
+988,Luz Soriano,28,Church,Witness Report,3
+989,Rico Castillo,42,School,CCTV,6
+990,Jose Reyes,34,Barangay Hall,Receipt,1
+991,Andres Pascual,38,Barangay Hall,CCTV,4
+992,Reynaldo Soriano,28,Barangay Hall,Torn Cloth,2
+993,Nena Torres,51,Market,Muddy Boots,4
+994,Bea Navarro,46,Market,Footprint,1
+995,Maria Santos,79,Sari-sari Store,Receipt,7
+996,Ana Mendoza,68,Pier,Mango Peel,3
+997,Dante Ramos,74,School,Mango Peel,8
+998,Mark Flores,62,Church,Witness Report,10
+999,Rico Villanueva,40,Rice Field,Footprint,3
+1000,Bea Mercado,30,Barangay Hall,CCTV,5

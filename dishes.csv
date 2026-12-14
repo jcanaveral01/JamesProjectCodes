@@ -1,0 +1,1001 @@
+id,name,price,category,prep_time,rating
+1,Crispy Fried Rice,133,Appetizer,21,1
+2,Tofu Halo-Halo,114,Noodles,10,3
+3,Tangy Nilaga,105,Drink,39,2
+4,Fish Menudo,489,Noodles,12,2
+5,Fish Sinigang,175,Soup,6,3
+6,Crispy Salad,77,Rice Meal,40,3
+7,Sweet Soup,412,Dessert,13,5
+8,Fish Sandwich,243,Drink,26,3
+9,Cheesy Fried Rice,276,Main Dish,20,4
+10,Chicken Caldereta,71,Snack,15,2
+11,Cheesy Shake,156,Snack,37,5
+12,Coconut Shake,458,Soup,17,1
+13,Creamy Menudo,436,Dessert,12,2
+14,Tofu Soup,372,Main Dish,33,4
+15,Squid Soup,191,Drink,15,4
+16,Squid Salad,157,Appetizer,41,5
+17,Spicy Salad,413,Main Dish,29,1
+18,Sweet Menudo,479,Main Dish,35,5
+19,Fresh Tinola,36,Soup,43,3
+20,Garlic Caldereta,385,Main Dish,35,2
+21,Egg Pancit,277,Soup,15,3
+22,Beef Fried Rice,168,Dessert,41,3
+23,Coconut Nilaga,40,Dessert,7,1
+24,Squid Soup,56,Dessert,24,2
+25,Shrimp Fried Rice,218,Rice Meal,42,3
+26,Crispy Pasta,326,Drink,20,2
+27,Chicken Bistek,284,Noodles,37,5
+28,Chicken Caldereta,460,Rice Meal,39,1
+29,Spicy Bistek,228,Soup,21,2
+30,Egg Sinigang,278,Drink,8,5
+31,Egg Menudo,61,Noodles,22,5
+32,Tangy Sisig,168,Rice Meal,42,4
+33,Egg Halo-Halo,254,Dessert,42,5
+34,Creamy Burger,481,Appetizer,7,4
+35,Spicy Sandwich,491,Main Dish,8,5
+36,Crispy Soup,233,Snack,24,5
+37,Mango Bistek,124,Noodles,20,1
+38,Garlic Fried Rice,104,Appetizer,12,2
+39,Smoky Lumpia,426,Snack,5,4
+40,Egg Shake,261,Dessert,27,4
+41,Egg Silog,155,Appetizer,33,4
+42,Pork Bistek,345,Dessert,37,4
+43,Pork Sisig,43,Appetizer,13,5
+44,Fresh Bistek,376,Main Dish,29,1
+45,Shrimp Lumpia,307,Drink,7,5
+46,Smoky Adobo,304,Noodles,26,1
+47,Egg Silog,93,Noodles,9,3
+48,Sweet Sandwich,170,Noodles,24,5
+49,Tofu Caldereta,479,Main Dish,14,5
+50,Squid Sandwich,183,Dessert,19,2
+51,Squid Menudo,178,Appetizer,44,1
+52,Creamy Soup,216,Snack,23,1
+53,Shrimp Burger,116,Soup,40,1
+54,Tofu Adobo,60,Noodles,6,5
+55,Veggie Halo-Halo,193,Appetizer,22,2
+56,Veggie Soup,419,Rice Meal,14,2
+57,Cheesy Soup,96,Main Dish,11,5
+58,Squid Salad,205,Snack,29,3
+59,Mango Halo-Halo,474,Rice Meal,20,2
+60,Chicken Menudo,34,Dessert,32,3
+61,Fish Sandwich,27,Drink,7,2
+62,Tofu Silog,99,Main Dish,36,1
+63,Coconut Sinigang,347,Snack,44,5
+64,Tofu Pancit,106,Soup,13,3
+65,Beef Lumpia,299,Appetizer,14,1
+66,Sweet Caldereta,207,Noodles,30,1
+67,Cheesy Silog,423,Soup,39,4
+68,Squid Fried Rice,155,Noodles,9,4
+69,Crispy Tinola,261,Appetizer,20,3
+70,Veggie Burger,371,Main Dish,26,4
+71,Spicy Pancit,138,Dessert,43,5
+72,Squid Pancit,281,Soup,45,5
+73,Garlic Pancit,399,Noodles,29,5
+74,Shrimp Adobo,182,Dessert,16,2
+75,Smoky Halo-Halo,499,Drink,36,2
+76,Crispy Halo-Halo,303,Drink,33,3
+77,Shrimp Sinigang,116,Drink,38,2
+78,Mango Shake,396,Noodles,23,4
+79,Mango Silog,306,Drink,30,3
+80,Egg Burger,460,Dessert,12,1
+81,Cheesy Halo-Halo,460,Dessert,26,1
+82,Egg Burger,126,Rice Meal,21,1
+83,Smoky Kare-Kare,168,Rice Meal,40,5
+84,Tangy Fried Rice,152,Drink,45,2
+85,Crispy Caldereta,38,Main Dish,28,5
+86,Mango Soup,485,Dessert,16,2
+87,Tofu Bistek,195,Noodles,32,4
+88,Tofu Bistek,54,Snack,15,3
+89,Coconut Tinola,367,Soup,40,3
+90,Egg Sisig,399,Snack,21,4
+91,Chicken Sinigang,394,Dessert,14,1
+92,Smoky Lumpia,72,Appetizer,7,4
+93,Creamy Salad,312,Main Dish,31,5
+94,Garlic Lumpia,142,Noodles,31,2
+95,Cheesy Soup,466,Rice Meal,32,3
+96,Shrimp Tinola,324,Main Dish,39,5
+97,Smoky Tinola,62,Dessert,31,2
+98,Crispy Bistek,248,Soup,18,2
+99,Egg Fried Rice,211,Main Dish,27,1
+100,Sweet Kare-Kare,122,Main Dish,17,3
+101,Egg Shake,354,Noodles,14,1
+102,Fresh Halo-Halo,280,Soup,13,2
+103,Fish Menudo,470,Snack,33,4
+104,Creamy Pasta,156,Dessert,33,3
+105,Cheesy Lumpia,370,Snack,6,2
+106,Garlic Halo-Halo,293,Noodles,35,4
+107,Smoky Bistek,348,Soup,44,2
+108,Crispy Pancit,128,Dessert,12,4
+109,Veggie Halo-Halo,239,Appetizer,10,1
+110,Coconut Lumpia,391,Appetizer,34,2
+111,Mango Silog,425,Appetizer,6,4
+112,Crispy Menudo,379,Soup,19,1
+113,Crispy Fried Rice,285,Drink,6,4
+114,Fish Bistek,363,Noodles,39,5
+115,Egg Bistek,27,Main Dish,9,2
+116,Veggie Bistek,45,Noodles,21,5
+117,Tangy Pancit,237,Appetizer,44,1
+118,Sweet Lumpia,67,Noodles,40,2
+119,Tangy Salad,136,Appetizer,30,5
+120,Squid Kare-Kare,288,Soup,26,2
+121,Fresh Pasta,271,Soup,30,1
+122,Veggie Salad,283,Soup,24,5
+123,Garlic Pancit,184,Dessert,22,3
+124,Veggie Pancit,172,Dessert,15,4
+125,Mango Tinola,364,Snack,12,4
+126,Tangy Burger,117,Rice Meal,24,4
+127,Spicy Sandwich,206,Rice Meal,25,5
+128,Sweet Fried Rice,481,Soup,27,5
+129,Mango Caldereta,315,Dessert,14,1
+130,Squid Sandwich,450,Dessert,28,3
+131,Tofu Salad,488,Appetizer,9,1
+132,Mango Shake,309,Noodles,45,4
+133,Beef Tinola,429,Snack,16,3
+134,Crispy Silog,318,Drink,7,5
+135,Garlic Caldereta,42,Dessert,9,2
+136,Chicken Sinigang,385,Appetizer,42,2
+137,Beef Pasta,336,Drink,21,3
+138,Pork Soup,382,Soup,14,1
+139,Veggie Bistek,459,Rice Meal,13,1
+140,Mango Pancit,168,Soup,45,2
+141,Chicken Nilaga,448,Noodles,20,1
+142,Chicken Shake,353,Main Dish,44,4
+143,Sweet Halo-Halo,103,Noodles,37,2
+144,Smoky Fried Rice,338,Dessert,16,2
+145,Egg Caldereta,232,Rice Meal,16,3
+146,Chicken Menudo,260,Noodles,7,5
+147,Cheesy Sandwich,51,Drink,8,4
+148,Tofu Tinola,112,Noodles,37,2
+149,Egg Kare-Kare,323,Rice Meal,16,5
+150,Sweet Tinola,309,Noodles,8,4
+151,Cheesy Kare-Kare,97,Snack,18,3
+152,Fresh Shake,141,Appetizer,16,1
+153,Cheesy Bistek,152,Rice Meal,18,4
+154,Spicy Fried Rice,134,Drink,17,2
+155,Chicken Caldereta,71,Drink,11,4
+156,Chicken Kare-Kare,156,Rice Meal,11,5
+157,Pork Sisig,423,Drink,13,4
+158,Chicken Adobo,325,Appetizer,19,1
+159,Chicken Menudo,305,Main Dish,36,3
+160,Spicy Tinola,42,Drink,38,4
+161,Squid Kare-Kare,427,Main Dish,30,5
+162,Fresh Pasta,443,Main Dish,31,5
+163,Garlic Adobo,323,Dessert,14,5
+164,Fresh Sandwich,354,Dessert,40,3
+165,Egg Burger,345,Rice Meal,31,4
+166,Chicken Lumpia,261,Soup,13,1
+167,Pork Tinola,478,Snack,31,2
+168,Sweet Halo-Halo,143,Snack,36,2
+169,Fish Burger,235,Drink,38,2
+170,Coconut Nilaga,114,Noodles,8,2
+171,Veggie Pasta,186,Snack,33,4
+172,Cheesy Shake,180,Dessert,41,5
+173,Veggie Salad,301,Main Dish,16,5
+174,Egg Sandwich,289,Rice Meal,40,4
+175,Shrimp Sinigang,105,Appetizer,18,1
+176,Sweet Shake,345,Appetizer,45,1
+177,Beef Fried Rice,126,Appetizer,30,5
+178,Shrimp Fried Rice,438,Dessert,7,1
+179,Tofu Lumpia,232,Dessert,24,5
+180,Chicken Shake,424,Appetizer,26,5
+181,Shrimp Menudo,491,Dessert,12,4
+182,Sweet Menudo,433,Main Dish,24,3
+183,Shrimp Adobo,42,Noodles,6,3
+184,Shrimp Sandwich,252,Appetizer,37,5
+185,Egg Nilaga,298,Soup,40,5
+186,Beef Halo-Halo,113,Soup,28,5
+187,Squid Adobo,207,Rice Meal,44,1
+188,Veggie Silog,473,Noodles,27,1
+189,Fish Menudo,39,Dessert,21,2
+190,Fresh Salad,376,Appetizer,36,2
+191,Veggie Salad,164,Soup,12,4
+192,Mango Lumpia,271,Main Dish,29,2
+193,Shrimp Fried Rice,343,Rice Meal,15,4
+194,Smoky Sandwich,61,Dessert,23,4
+195,Fresh Adobo,31,Appetizer,16,5
+196,Veggie Tinola,179,Appetizer,8,2
+197,Garlic Adobo,473,Appetizer,7,4
+198,Cheesy Nilaga,331,Soup,26,4
+199,Coconut Caldereta,367,Dessert,33,1
+200,Crispy Soup,128,Rice Meal,13,4
+201,Cheesy Sinigang,339,Appetizer,6,5
+202,Egg Salad,320,Main Dish,24,3
+203,Fish Lumpia,368,Main Dish,13,5
+204,Shrimp Nilaga,304,Rice Meal,41,5
+205,Creamy Sisig,350,Snack,44,1
+206,Mango Burger,263,Soup,6,1
+207,Egg Adobo,487,Main Dish,23,4
+208,Beef Tinola,384,Rice Meal,42,3
+209,Garlic Sinigang,92,Drink,41,4
+210,Mango Halo-Halo,140,Snack,29,2
+211,Shrimp Menudo,217,Snack,36,4
+212,Garlic Bistek,337,Soup,40,3
+213,Egg Salad,493,Soup,6,1
+214,Coconut Sandwich,274,Drink,30,3
+215,Beef Pancit,453,Appetizer,41,1
+216,Crispy Caldereta,258,Noodles,17,2
+217,Chicken Lumpia,58,Drink,7,5
+218,Smoky Caldereta,36,Noodles,23,5
+219,Sweet Soup,218,Appetizer,25,5
+220,Smoky Caldereta,118,Rice Meal,20,1
+221,Pork Lumpia,188,Dessert,30,4
+222,Spicy Pancit,173,Appetizer,28,4
+223,Mango Burger,161,Snack,20,4
+224,Smoky Pasta,39,Main Dish,39,3
+225,Tangy Soup,346,Main Dish,16,5
+226,Tofu Sisig,54,Noodles,28,1
+227,Cheesy Bistek,97,Drink,40,2
+228,Crispy Caldereta,306,Snack,11,2
+229,Fish Pancit,68,Appetizer,33,4
+230,Pork Lumpia,130,Appetizer,39,2
+231,Tangy Halo-Halo,268,Noodles,15,3
+232,Shrimp Shake,405,Rice Meal,8,3
+233,Squid Shake,347,Dessert,5,3
+234,Spicy Sisig,406,Noodles,8,2
+235,Garlic Caldereta,479,Main Dish,5,5
+236,Spicy Kare-Kare,269,Soup,38,2
+237,Pork Pancit,365,Main Dish,43,1
+238,Fresh Sisig,326,Appetizer,45,4
+239,Tofu Silog,381,Soup,13,2
+240,Coconut Nilaga,154,Rice Meal,36,1
+241,Sweet Sandwich,367,Snack,13,1
+242,Tofu Caldereta,271,Drink,9,5
+243,Spicy Caldereta,487,Main Dish,29,5
+244,Tangy Burger,150,Snack,34,4
+245,Spicy Pancit,500,Appetizer,32,2
+246,Sweet Sandwich,270,Appetizer,18,5
+247,Spicy Lumpia,181,Soup,25,1
+248,Cheesy Menudo,449,Noodles,45,5
+249,Cheesy Bistek,173,Dessert,25,2
+250,Veggie Fried Rice,429,Main Dish,44,4
+251,Tangy Tinola,163,Snack,43,3
+252,Cheesy Tinola,206,Snack,26,5
+253,Chicken Lumpia,43,Snack,10,3
+254,Squid Sinigang,232,Drink,13,4
+255,Chicken Sisig,109,Snack,7,3
+256,Egg Halo-Halo,491,Soup,34,3
+257,Spicy Fried Rice,275,Appetizer,28,4
+258,Coconut Sinigang,212,Drink,8,2
+259,Tofu Burger,292,Dessert,24,1
+260,Creamy Kare-Kare,91,Appetizer,27,4
+261,Tangy Sinigang,36,Soup,5,4
+262,Tangy Sisig,452,Drink,9,2
+263,Tofu Sisig,341,Rice Meal,19,4
+264,Chicken Bistek,80,Appetizer,22,4
+265,Sweet Silog,259,Rice Meal,24,1
+266,Mango Tinola,264,Soup,23,2
+267,Egg Soup,44,Rice Meal,18,2
+268,Coconut Pasta,39,Noodles,23,4
+269,Beef Salad,351,Rice Meal,11,3
+270,Beef Pancit,338,Rice Meal,38,1
+271,Squid Sinigang,296,Rice Meal,13,4
+272,Squid Nilaga,143,Dessert,13,4
+273,Pork Bistek,423,Main Dish,33,5
+274,Egg Tinola,152,Drink,18,5
+275,Tangy Lumpia,71,Dessert,8,5
+276,Beef Shake,214,Drink,44,3
+277,Sweet Tinola,378,Drink,5,3
+278,Creamy Shake,226,Snack,19,4
+279,Squid Lumpia,111,Noodles,40,4
+280,Tofu Pasta,429,Snack,34,2
+281,Garlic Menudo,319,Rice Meal,27,2
+282,Coconut Sinigang,214,Noodles,38,4
+283,Creamy Shake,392,Soup,35,3
+284,Spicy Kare-Kare,167,Soup,31,2
+285,Fish Pancit,297,Soup,36,1
+286,Fish Halo-Halo,54,Soup,37,1
+287,Garlic Halo-Halo,357,Drink,32,2
+288,Tangy Kare-Kare,166,Appetizer,25,4
+289,Coconut Salad,122,Drink,36,2
+290,Mango Menudo,401,Dessert,19,2
+291,Fresh Sandwich,349,Main Dish,17,1
+292,Smoky Salad,148,Noodles,38,4
+293,Veggie Fried Rice,187,Drink,30,3
+294,Coconut Sandwich,152,Soup,34,4
+295,Squid Kare-Kare,290,Noodles,18,2
+296,Pork Fried Rice,212,Noodles,25,4
+297,Egg Shake,175,Snack,27,5
+298,Tofu Nilaga,311,Rice Meal,30,5
+299,Coconut Pancit,272,Drink,29,3
+300,Spicy Kare-Kare,335,Noodles,15,5
+301,Coconut Pasta,414,Snack,33,4
+302,Shrimp Bistek,157,Snack,10,5
+303,Veggie Tinola,233,Soup,22,1
+304,Creamy Shake,218,Soup,30,5
+305,Coconut Caldereta,492,Rice Meal,21,2
+306,Egg Fried Rice,254,Main Dish,43,2
+307,Cheesy Lumpia,394,Main Dish,24,4
+308,Cheesy Fried Rice,434,Main Dish,12,5
+309,Crispy Soup,278,Appetizer,25,1
+310,Pork Kare-Kare,430,Noodles,30,4
+311,Beef Menudo,255,Snack,44,3
+312,Crispy Shake,53,Drink,39,5
+313,Spicy Nilaga,219,Main Dish,8,2
+314,Fresh Pasta,414,Dessert,21,5
+315,Pork Shake,269,Rice Meal,44,5
+316,Coconut Adobo,150,Main Dish,31,1
+317,Creamy Bistek,74,Drink,16,5
+318,Fish Salad,112,Appetizer,45,1
+319,Veggie Salad,452,Snack,23,2
+320,Egg Adobo,320,Dessert,29,2
+321,Squid Burger,430,Soup,12,3
+322,Fish Shake,364,Snack,17,2
+323,Garlic Fried Rice,260,Soup,34,3
+324,Squid Bistek,411,Drink,8,2
+325,Tofu Pancit,288,Appetizer,8,4
+326,Sweet Menudo,62,Snack,24,1
+327,Sweet Caldereta,155,Main Dish,35,5
+328,Crispy Pancit,364,Drink,39,3
+329,Shrimp Sisig,451,Noodles,28,4
+330,Egg Silog,347,Drink,29,1
+331,Pork Caldereta,420,Appetizer,43,3
+332,Creamy Pancit,73,Appetizer,32,1
+333,Mango Burger,97,Soup,40,4
+334,Cheesy Fried Rice,181,Dessert,40,2
+335,Egg Salad,217,Dessert,36,3
+336,Veggie Adobo,437,Soup,33,3
+337,Fish Shake,447,Appetizer,43,1
+338,Creamy Menudo,128,Dessert,6,5
+339,Tangy Adobo,384,Snack,18,1
+340,Spicy Menudo,214,Snack,8,3
+341,Spicy Bistek,157,Soup,33,5
+342,Veggie Lumpia,301,Drink,42,4
+343,Tangy Pasta,444,Noodles,32,5
+344,Tofu Halo-Halo,225,Rice Meal,20,4
+345,Mango Sisig,271,Soup,23,3
+346,Veggie Silog,109,Appetizer,24,4
+347,Mango Pasta,253,Appetizer,39,1
+348,Sweet Pasta,334,Soup,26,5
+349,Sweet Pancit,55,Noodles,17,2
+350,Smoky Halo-Halo,468,Drink,29,2
+351,Chicken Soup,67,Snack,8,4
+352,Crispy Bistek,350,Rice Meal,28,5
+353,Sweet Sandwich,208,Noodles,44,4
+354,Crispy Sisig,460,Appetizer,41,3
+355,Spicy Menudo,189,Rice Meal,9,2
+356,Coconut Sisig,342,Rice Meal,12,4
+357,Beef Burger,441,Main Dish,30,1
+358,Shrimp Halo-Halo,69,Main Dish,10,1
+359,Fresh Pancit,389,Snack,19,1
+360,Cheesy Sinigang,302,Dessert,23,4
+361,Coconut Sinigang,289,Drink,23,1
+362,Creamy Sisig,189,Main Dish,43,2
+363,Coconut Kare-Kare,197,Soup,43,2
+364,Smoky Halo-Halo,497,Soup,31,2
+365,Sweet Adobo,410,Dessert,14,2
+366,Spicy Adobo,369,Dessert,11,1
+367,Beef Menudo,235,Main Dish,32,1
+368,Sweet Pancit,319,Snack,27,5
+369,Veggie Sinigang,58,Main Dish,10,5
+370,Shrimp Lumpia,25,Drink,15,2
+371,Beef Lumpia,495,Soup,12,2
+372,Egg Fried Rice,474,Soup,11,2
+373,Veggie Burger,117,Noodles,6,3
+374,Egg Caldereta,216,Noodles,5,2
+375,Tangy Soup,411,Drink,12,4
+376,Chicken Adobo,196,Drink,27,2
+377,Egg Kare-Kare,38,Main Dish,20,2
+378,Fresh Soup,385,Soup,33,5
+379,Fresh Bistek,370,Snack,24,5
+380,Sweet Menudo,190,Snack,7,1
+381,Garlic Tinola,175,Rice Meal,34,4
+382,Chicken Burger,194,Snack,5,3
+383,Spicy Tinola,242,Drink,33,5
+384,Fish Adobo,440,Drink,12,2
+385,Spicy Tinola,23,Soup,9,5
+386,Shrimp Pasta,351,Snack,17,4
+387,Coconut Halo-Halo,106,Rice Meal,26,5
+388,Tofu Caldereta,123,Appetizer,9,3
+389,Fish Burger,446,Noodles,10,4
+390,Veggie Bistek,454,Drink,23,3
+391,Chicken Burger,113,Main Dish,10,3
+392,Cheesy Nilaga,152,Drink,6,3
+393,Cheesy Shake,96,Soup,33,5
+394,Veggie Soup,287,Rice Meal,19,2
+395,Tofu Soup,176,Drink,34,4
+396,Chicken Adobo,30,Soup,41,5
+397,Tofu Shake,44,Appetizer,21,3
+398,Tofu Tinola,487,Appetizer,10,1
+399,Pork Soup,406,Noodles,31,2
+400,Egg Pasta,436,Dessert,11,4
+401,Cheesy Sinigang,72,Snack,5,4
+402,Tofu Halo-Halo,469,Rice Meal,40,3
+403,Creamy Shake,489,Drink,32,4
+404,Sweet Caldereta,41,Drink,14,2
+405,Garlic Burger,150,Drink,9,4
+406,Garlic Sandwich,277,Soup,33,5
+407,Crispy Shake,247,Rice Meal,8,3
+408,Cheesy Nilaga,130,Snack,41,3
+409,Sweet Soup,87,Rice Meal,43,4
+410,Cheesy Menudo,103,Noodles,37,2
+411,Spicy Halo-Halo,119,Appetizer,16,3
+412,Veggie Caldereta,440,Main Dish,15,5
+413,Crispy Burger,498,Main Dish,42,2
+414,Pork Soup,437,Drink,39,3
+415,Cheesy Silog,257,Soup,29,4
+416,Creamy Salad,85,Drink,12,2
+417,Garlic Sandwich,109,Rice Meal,15,3
+418,Pork Tinola,422,Drink,30,5
+419,Tangy Adobo,395,Snack,5,1
+420,Beef Menudo,172,Main Dish,11,1
+421,Shrimp Shake,424,Dessert,43,5
+422,Mango Sinigang,162,Appetizer,14,3
+423,Mango Bistek,284,Main Dish,13,2
+424,Garlic Silog,420,Drink,42,5
+425,Mango Burger,258,Snack,28,4
+426,Egg Soup,267,Main Dish,45,3
+427,Beef Tinola,138,Main Dish,21,5
+428,Fresh Shake,20,Snack,26,4
+429,Smoky Nilaga,64,Dessert,11,1
+430,Garlic Kare-Kare,330,Dessert,38,4
+431,Tofu Sisig,276,Noodles,8,5
+432,Tangy Nilaga,470,Snack,10,5
+433,Squid Pasta,313,Noodles,27,5
+434,Beef Sisig,198,Soup,40,2
+435,Fresh Soup,390,Drink,14,1
+436,Fish Sandwich,319,Soup,44,5
+437,Egg Nilaga,315,Appetizer,28,1
+438,Chicken Tinola,82,Appetizer,27,4
+439,Egg Pancit,323,Rice Meal,39,2
+440,Garlic Shake,500,Main Dish,39,3
+441,Smoky Fried Rice,242,Appetizer,9,1
+442,Mango Sinigang,37,Dessert,6,2
+443,Pork Menudo,84,Appetizer,21,1
+444,Crispy Menudo,158,Soup,23,2
+445,Egg Nilaga,164,Drink,37,1
+446,Pork Silog,251,Main Dish,31,3
+447,Squid Tinola,119,Snack,17,4
+448,Chicken Bistek,69,Drink,31,3
+449,Veggie Halo-Halo,337,Noodles,8,3
+450,Cheesy Caldereta,172,Snack,10,2
+451,Tofu Nilaga,310,Rice Meal,44,2
+452,Chicken Caldereta,125,Appetizer,23,3
+453,Beef Caldereta,459,Rice Meal,30,4
+454,Cheesy Pancit,269,Snack,6,2
+455,Shrimp Salad,210,Appetizer,38,4
+456,Cheesy Caldereta,455,Drink,15,2
+457,Crispy Shake,416,Noodles,13,2
+458,Squid Burger,112,Soup,12,1
+459,Cheesy Lumpia,179,Main Dish,8,5
+460,Squid Burger,377,Main Dish,17,2
+461,Sweet Burger,368,Snack,10,4
+462,Tofu Fried Rice,272,Soup,43,3
+463,Chicken Sisig,154,Noodles,28,5
+464,Tangy Pancit,43,Appetizer,26,3
+465,Chicken Tinola,79,Dessert,12,2
+466,Beef Soup,399,Rice Meal,15,2
+467,Mango Nilaga,323,Drink,21,1
+468,Sweet Silog,426,Soup,27,4
+469,Egg Nilaga,176,Snack,19,3
+470,Mango Bistek,146,Dessert,9,5
+471,Sweet Sandwich,31,Noodles,34,5
+472,Coconut Sandwich,78,Noodles,7,1
+473,Creamy Caldereta,174,Noodles,10,5
+474,Fresh Shake,315,Soup,16,4
+475,Garlic Bistek,116,Drink,29,4
+476,Pork Burger,477,Dessert,26,3
+477,Tofu Shake,413,Soup,45,2
+478,Shrimp Bistek,467,Appetizer,15,3
+479,Crispy Caldereta,446,Appetizer,9,2
+480,Tangy Adobo,276,Drink,29,1
+481,Smoky Kare-Kare,57,Appetizer,41,3
+482,Cheesy Caldereta,444,Noodles,31,2
+483,Veggie Sinigang,195,Dessert,10,1
+484,Squid Lumpia,80,Snack,7,1
+485,Mango Halo-Halo,432,Main Dish,31,2
+486,Beef Fried Rice,95,Snack,36,3
+487,Fish Menudo,130,Drink,20,5
+488,Veggie Sinigang,181,Dessert,17,4
+489,Tangy Sisig,423,Dessert,37,3
+490,Mango Salad,468,Noodles,39,3
+491,Squid Bistek,265,Main Dish,37,3
+492,Tangy Pasta,207,Main Dish,17,5
+493,Cheesy Caldereta,217,Drink,13,1
+494,Smoky Burger,265,Main Dish,32,1
+495,Spicy Sinigang,130,Snack,34,2
+496,Tofu Bistek,425,Rice Meal,38,1
+497,Crispy Fried Rice,274,Drink,43,2
+498,Spicy Caldereta,499,Drink,7,1
+499,Creamy Halo-Halo,310,Snack,12,4
+500,Coconut Menudo,289,Dessert,5,5
+501,Creamy Sandwich,160,Dessert,30,1
+502,Smoky Kare-Kare,387,Snack,35,5
+503,Cheesy Sandwich,280,Dessert,19,4
+504,Coconut Sandwich,481,Noodles,38,2
+505,Sweet Salad,334,Noodles,9,1
+506,Squid Soup,61,Snack,23,1
+507,Chicken Burger,302,Drink,22,2
+508,Spicy Fried Rice,366,Noodles,7,4
+509,Shrimp Adobo,395,Noodles,21,1
+510,Fish Kare-Kare,195,Main Dish,37,3
+511,Chicken Menudo,479,Snack,24,5
+512,Pork Pancit,364,Noodles,20,1
+513,Shrimp Shake,201,Drink,41,4
+514,Fresh Lumpia,121,Drink,44,3
+515,Spicy Sisig,269,Noodles,33,3
+516,Fish Silog,274,Drink,25,3
+517,Tofu Sisig,408,Appetizer,32,5
+518,Smoky Pasta,469,Snack,21,2
+519,Cheesy Menudo,229,Appetizer,18,3
+520,Creamy Halo-Halo,247,Appetizer,11,1
+521,Squid Burger,231,Appetizer,32,2
+522,Fresh Halo-Halo,256,Soup,14,5
+523,Coconut Pasta,145,Appetizer,37,2
+524,Garlic Caldereta,442,Appetizer,11,4
+525,Fish Kare-Kare,298,Dessert,43,1
+526,Coconut Tinola,77,Appetizer,35,2
+527,Shrimp Kare-Kare,287,Rice Meal,33,2
+528,Crispy Salad,302,Snack,7,1
+529,Veggie Menudo,196,Noodles,35,4
+530,Garlic Pasta,150,Dessert,37,4
+531,Tofu Adobo,389,Soup,24,1
+532,Veggie Pancit,244,Main Dish,6,1
+533,Creamy Salad,352,Soup,6,4
+534,Chicken Caldereta,383,Drink,24,4
+535,Fish Soup,201,Soup,26,2
+536,Garlic Salad,403,Appetizer,13,2
+537,Squid Lumpia,443,Main Dish,39,3
+538,Crispy Pasta,282,Main Dish,29,5
+539,Coconut Bistek,247,Dessert,45,1
+540,Crispy Silog,160,Noodles,23,4
+541,Shrimp Silog,482,Rice Meal,44,4
+542,Tangy Pasta,427,Soup,32,5
+543,Sweet Kare-Kare,144,Snack,12,5
+544,Veggie Lumpia,326,Appetizer,16,4
+545,Smoky Soup,483,Main Dish,13,5
+546,Pork Soup,424,Rice Meal,19,2
+547,Tangy Nilaga,174,Main Dish,33,2
+548,Pork Lumpia,171,Noodles,38,2
+549,Coconut Kare-Kare,279,Drink,38,2
+550,Crispy Shake,26,Rice Meal,45,2
+551,Pork Soup,141,Soup,20,5
+552,Mango Fried Rice,100,Dessert,20,3
+553,Coconut Lumpia,265,Drink,27,5
+554,Tofu Nilaga,37,Dessert,11,1
+555,Veggie Shake,142,Drink,42,5
+556,Crispy Soup,439,Snack,26,4
+557,Tangy Fried Rice,155,Appetizer,39,3
+558,Tofu Bistek,33,Main Dish,41,4
+559,Spicy Bistek,424,Drink,39,3
+560,Spicy Kare-Kare,108,Drink,19,3
+561,Egg Tinola,380,Dessert,35,3
+562,Spicy Soup,88,Appetizer,8,2
+563,Fresh Menudo,163,Soup,32,1
+564,Tangy Soup,77,Appetizer,21,2
+565,Tofu Sinigang,123,Main Dish,23,4
+566,Veggie Sisig,42,Noodles,20,5
+567,Shrimp Sinigang,268,Main Dish,45,4
+568,Spicy Tinola,24,Main Dish,43,4
+569,Beef Lumpia,63,Snack,41,1
+570,Tangy Burger,448,Main Dish,21,1
+571,Fish Sandwich,357,Dessert,23,1
+572,Sweet Bistek,22,Snack,20,3
+573,Veggie Caldereta,172,Appetizer,8,3
+574,Cheesy Caldereta,357,Rice Meal,38,1
+575,Fish Shake,127,Noodles,35,3
+576,Mango Nilaga,412,Drink,39,1
+577,Veggie Nilaga,249,Soup,34,2
+578,Egg Fried Rice,23,Rice Meal,40,4
+579,Creamy Salad,354,Dessert,39,3
+580,Mango Adobo,327,Main Dish,10,2
+581,Tangy Tinola,295,Rice Meal,40,4
+582,Tangy Adobo,184,Rice Meal,38,2
+583,Crispy Nilaga,217,Rice Meal,13,4
+584,Smoky Sinigang,308,Snack,32,1
+585,Spicy Lumpia,31,Rice Meal,24,1
+586,Squid Kare-Kare,384,Drink,33,2
+587,Fresh Halo-Halo,253,Rice Meal,45,1
+588,Fish Sinigang,288,Appetizer,27,4
+589,Egg Nilaga,387,Snack,18,5
+590,Fresh Nilaga,85,Drink,14,1
+591,Tofu Sinigang,453,Drink,14,5
+592,Beef Silog,462,Drink,45,2
+593,Tangy Bistek,202,Rice Meal,29,5
+594,Cheesy Kare-Kare,109,Main Dish,19,2
+595,Mango Shake,40,Soup,35,4
+596,Pork Kare-Kare,297,Noodles,33,3
+597,Tangy Fried Rice,492,Main Dish,28,5
+598,Creamy Kare-Kare,138,Soup,39,2
+599,Squid Pancit,209,Dessert,8,4
+600,Spicy Burger,271,Dessert,10,5
+601,Cheesy Sisig,247,Snack,24,2
+602,Pork Tinola,114,Snack,19,2
+603,Crispy Tinola,424,Soup,30,5
+604,Squid Fried Rice,275,Soup,29,3
+605,Chicken Kare-Kare,243,Soup,34,2
+606,Pork Sandwich,222,Snack,35,4
+607,Fish Sisig,443,Dessert,45,2
+608,Sweet Lumpia,487,Main Dish,33,4
+609,Crispy Kare-Kare,310,Rice Meal,19,3
+610,Crispy Halo-Halo,75,Dessert,35,3
+611,Spicy Silog,469,Noodles,12,1
+612,Fresh Caldereta,219,Main Dish,31,4
+613,Smoky Soup,104,Soup,43,3
+614,Smoky Caldereta,303,Soup,36,4
+615,Egg Salad,175,Drink,27,1
+616,Beef Pasta,441,Drink,18,5
+617,Veggie Pancit,193,Appetizer,16,2
+618,Tangy Salad,185,Rice Meal,34,4
+619,Tofu Kare-Kare,267,Appetizer,40,5
+620,Spicy Sisig,90,Main Dish,24,5
+621,Sweet Halo-Halo,418,Main Dish,27,4
+622,Creamy Burger,257,Dessert,23,2
+623,Beef Bistek,381,Dessert,25,4
+624,Squid Lumpia,25,Rice Meal,27,1
+625,Coconut Lumpia,390,Snack,24,3
+626,Shrimp Bistek,78,Dessert,30,5
+627,Beef Fried Rice,145,Main Dish,13,3
+628,Garlic Burger,499,Snack,24,3
+629,Veggie Lumpia,226,Appetizer,23,5
+630,Chicken Pancit,229,Drink,22,3
+631,Veggie Fried Rice,21,Soup,25,5
+632,Tofu Sandwich,242,Soup,9,3
+633,Veggie Sinigang,105,Main Dish,11,2
+634,Coconut Burger,153,Drink,5,1
+635,Fresh Burger,91,Appetizer,15,3
+636,Chicken Tinola,148,Drink,24,3
+637,Chicken Shake,434,Dessert,34,3
+638,Sweet Sisig,227,Snack,24,2
+639,Pork Pasta,169,Dessert,7,3
+640,Coconut Caldereta,167,Dessert,31,1
+641,Sweet Pasta,198,Snack,36,2
+642,Cheesy Tinola,446,Soup,35,4
+643,Beef Sisig,477,Soup,37,5
+644,Mango Adobo,394,Soup,21,2
+645,Chicken Sisig,410,Noodles,25,3
+646,Beef Pancit,352,Noodles,22,2
+647,Veggie Burger,181,Appetizer,11,2
+648,Fish Pasta,220,Rice Meal,6,2
+649,Chicken Silog,449,Soup,18,1
+650,Veggie Sisig,64,Main Dish,19,1
+651,Creamy Pasta,136,Snack,5,1
+652,Tangy Fried Rice,144,Dessert,27,1
+653,Crispy Caldereta,393,Soup,19,4
+654,Pork Kare-Kare,435,Main Dish,12,4
+655,Pork Soup,49,Main Dish,5,4
+656,Creamy Shake,384,Dessert,26,3
+657,Sweet Adobo,361,Snack,31,4
+658,Mango Bistek,117,Noodles,40,5
+659,Beef Pancit,357,Noodles,37,1
+660,Mango Pasta,370,Appetizer,18,2
+661,Shrimp Salad,350,Drink,44,4
+662,Crispy Sandwich,425,Main Dish,6,2
+663,Fresh Soup,486,Dessert,8,3
+664,Fresh Halo-Halo,98,Snack,31,2
+665,Squid Lumpia,71,Appetizer,44,2
+666,Spicy Pasta,229,Snack,16,4
+667,Crispy Tinola,122,Main Dish,5,1
+668,Pork Salad,246,Drink,41,3
+669,Sweet Adobo,355,Noodles,44,2
+670,Coconut Halo-Halo,378,Snack,43,4
+671,Coconut Kare-Kare,190,Main Dish,11,2
+672,Cheesy Bistek,380,Soup,23,4
+673,Squid Caldereta,199,Rice Meal,28,1
+674,Squid Halo-Halo,199,Drink,42,5
+675,Beef Shake,295,Rice Meal,9,4
+676,Creamy Nilaga,46,Main Dish,9,1
+677,Coconut Salad,278,Rice Meal,36,5
+678,Coconut Fried Rice,260,Dessert,21,4
+679,Chicken Soup,273,Main Dish,45,5
+680,Tofu Tinola,378,Main Dish,23,4
+681,Fish Pasta,389,Noodles,44,5
+682,Egg Caldereta,433,Appetizer,27,1
+683,Garlic Sandwich,222,Snack,26,2
+684,Veggie Pancit,410,Soup,15,2
+685,Cheesy Pancit,180,Rice Meal,20,3
+686,Cheesy Bistek,139,Appetizer,30,4
+687,Squid Burger,266,Main Dish,45,5
+688,Creamy Soup,321,Drink,12,4
+689,Garlic Silog,169,Appetizer,28,3
+690,Tofu Fried Rice,400,Noodles,6,4
+691,Creamy Lumpia,346,Snack,29,2
+692,Fish Lumpia,195,Drink,6,1
+693,Creamy Lumpia,416,Main Dish,26,3
+694,Mango Halo-Halo,111,Soup,15,1
+695,Veggie Salad,117,Drink,23,3
+696,Tofu Burger,118,Drink,21,1
+697,Fresh Burger,111,Soup,7,3
+698,Sweet Sinigang,254,Soup,34,1
+699,Fish Caldereta,286,Dessert,29,4
+700,Tangy Pancit,117,Soup,29,3
+701,Veggie Burger,299,Main Dish,28,5
+702,Mango Adobo,57,Snack,38,5
+703,Creamy Sinigang,245,Rice Meal,26,4
+704,Creamy Lumpia,354,Snack,13,4
+705,Cheesy Kare-Kare,296,Drink,21,4
+706,Shrimp Tinola,404,Main Dish,23,1
+707,Garlic Soup,174,Soup,16,2
+708,Chicken Fried Rice,377,Appetizer,37,1
+709,Sweet Nilaga,113,Rice Meal,5,2
+710,Spicy Shake,437,Drink,22,4
+711,Egg Bistek,128,Rice Meal,34,1
+712,Sweet Shake,301,Noodles,36,5
+713,Squid Adobo,95,Main Dish,21,2
+714,Cheesy Salad,363,Dessert,31,4
+715,Sweet Bistek,34,Snack,33,4
+716,Pork Shake,459,Soup,43,2
+717,Squid Shake,63,Main Dish,35,1
+718,Sweet Bistek,426,Main Dish,25,5
+719,Mango Shake,337,Noodles,29,1
+720,Cheesy Burger,446,Appetizer,5,4
+721,Tofu Pasta,286,Drink,16,4
+722,Smoky Adobo,128,Appetizer,18,4
+723,Spicy Fried Rice,389,Drink,42,2
+724,Creamy Sinigang,188,Soup,23,2
+725,Cheesy Salad,451,Drink,33,2
+726,Chicken Pancit,375,Dessert,20,1
+727,Garlic Sandwich,212,Noodles,38,2
+728,Creamy Menudo,52,Main Dish,44,4
+729,Fresh Caldereta,418,Appetizer,42,4
+730,Tofu Bistek,94,Dessert,40,2
+731,Egg Burger,320,Dessert,26,3
+732,Tangy Burger,460,Dessert,21,4
+733,Creamy Halo-Halo,467,Main Dish,44,2
+734,Fresh Silog,449,Soup,32,3
+735,Smoky Halo-Halo,449,Drink,10,3
+736,Smoky Menudo,384,Drink,5,2
+737,Veggie Shake,476,Noodles,33,1
+738,Creamy Kare-Kare,446,Snack,26,1
+739,Mango Caldereta,43,Appetizer,11,3
+740,Chicken Kare-Kare,464,Noodles,43,1
+741,Squid Menudo,137,Soup,11,5
+742,Fish Fried Rice,337,Main Dish,28,1
+743,Fish Adobo,264,Appetizer,17,1
+744,Pork Shake,185,Rice Meal,18,1
+745,Coconut Kare-Kare,196,Rice Meal,14,4
+746,Coconut Burger,219,Soup,39,5
+747,Beef Salad,153,Soup,45,5
+748,Tangy Sinigang,142,Rice Meal,38,1
+749,Spicy Nilaga,454,Snack,16,2
+750,Coconut Lumpia,62,Noodles,28,1
+751,Tofu Lumpia,472,Snack,7,3
+752,Mango Halo-Halo,155,Rice Meal,42,2
+753,Tangy Sandwich,66,Snack,24,1
+754,Egg Tinola,464,Main Dish,12,5
+755,Tangy Burger,234,Drink,11,2
+756,Garlic Soup,310,Soup,39,5
+757,Crispy Lumpia,331,Dessert,33,1
+758,Veggie Fried Rice,40,Snack,15,5
+759,Pork Lumpia,105,Main Dish,36,4
+760,Smoky Caldereta,269,Snack,43,2
+761,Smoky Sandwich,331,Dessert,38,4
+762,Smoky Tinola,249,Drink,20,3
+763,Shrimp Sisig,452,Snack,35,1
+764,Tofu Nilaga,500,Drink,16,2
+765,Spicy Kare-Kare,145,Drink,18,1
+766,Garlic Salad,112,Soup,9,5
+767,Chicken Halo-Halo,76,Soup,33,4
+768,Veggie Silog,36,Drink,9,2
+769,Squid Salad,48,Drink,44,2
+770,Shrimp Tinola,72,Main Dish,22,4
+771,Tofu Lumpia,163,Dessert,19,2
+772,Smoky Salad,408,Snack,6,3
+773,Tofu Adobo,196,Snack,30,1
+774,Pork Adobo,175,Main Dish,35,5
+775,Spicy Sinigang,102,Appetizer,24,3
+776,Crispy Sinigang,134,Main Dish,25,3
+777,Crispy Sisig,311,Snack,9,1
+778,Smoky Soup,264,Snack,36,4
+779,Mango Sisig,286,Appetizer,34,4
+780,Fresh Halo-Halo,301,Appetizer,12,3
+781,Sweet Lumpia,460,Drink,16,1
+782,Squid Salad,109,Dessert,43,2
+783,Creamy Pasta,65,Dessert,43,1
+784,Beef Nilaga,72,Appetizer,28,1
+785,Mango Salad,155,Snack,40,3
+786,Pork Kare-Kare,385,Dessert,32,3
+787,Spicy Sinigang,121,Drink,40,5
+788,Fresh Sandwich,290,Main Dish,22,1
+789,Crispy Shake,485,Rice Meal,37,3
+790,Egg Silog,346,Drink,9,2
+791,Veggie Nilaga,139,Drink,35,4
+792,Creamy Halo-Halo,462,Rice Meal,21,3
+793,Beef Sinigang,207,Soup,11,4
+794,Coconut Sinigang,350,Dessert,26,3
+795,Mango Nilaga,263,Drink,43,5
+796,Fish Kare-Kare,376,Snack,28,5
+797,Beef Pancit,500,Drink,29,1
+798,Creamy Nilaga,38,Drink,43,1
+799,Coconut Caldereta,197,Snack,23,1
+800,Tangy Soup,166,Rice Meal,34,5
+801,Spicy Tinola,450,Appetizer,26,1
+802,Fish Salad,413,Main Dish,14,4
+803,Spicy Adobo,290,Main Dish,33,3
+804,Tangy Shake,347,Main Dish,19,4
+805,Sweet Sinigang,390,Noodles,6,1
+806,Cheesy Sinigang,290,Appetizer,22,2
+807,Coconut Silog,339,Appetizer,45,4
+808,Tofu Pasta,337,Rice Meal,35,4
+809,Egg Nilaga,330,Rice Meal,16,3
+810,Smoky Sandwich,132,Rice Meal,39,2
+811,Spicy Menudo,404,Noodles,43,1
+812,Tangy Sandwich,295,Soup,38,1
+813,Garlic Bistek,129,Noodles,32,3
+814,Mango Halo-Halo,311,Drink,26,4
+815,Fish Fried Rice,233,Dessert,35,5
+816,Egg Sandwich,158,Snack,22,2
+817,Beef Sinigang,193,Noodles,22,5
+818,Fresh Lumpia,333,Snack,21,4
+819,Creamy Bistek,331,Soup,22,2
+820,Tangy Pasta,169,Dessert,11,1
+821,Mango Adobo,155,Noodles,17,3
+822,Tangy Burger,219,Main Dish,40,1
+823,Smoky Adobo,473,Soup,5,5
+824,Chicken Adobo,49,Drink,10,1
+825,Beef Tinola,128,Rice Meal,5,1
+826,Creamy Soup,148,Appetizer,14,3
+827,Tofu Silog,321,Soup,11,3
+828,Egg Silog,199,Main Dish,11,5
+829,Coconut Sisig,128,Dessert,37,5
+830,Mango Kare-Kare,409,Noodles,42,5
+831,Tofu Tinola,418,Snack,6,3
+832,Shrimp Lumpia,442,Dessert,26,5
+833,Shrimp Halo-Halo,60,Drink,41,3
+834,Cheesy Salad,398,Noodles,40,1
+835,Mango Kare-Kare,478,Snack,13,1
+836,Fish Salad,378,Main Dish,41,4
+837,Mango Kare-Kare,197,Noodles,18,3
+838,Shrimp Shake,170,Drink,17,5
+839,Cheesy Pasta,303,Drink,28,3
+840,Pork Silog,366,Snack,43,4
+841,Beef Kare-Kare,79,Snack,19,1
+842,Tangy Silog,141,Soup,15,5
+843,Beef Sandwich,42,Main Dish,14,3
+844,Tofu Lumpia,317,Drink,22,1
+845,Tofu Sandwich,373,Dessert,29,3
+846,Crispy Adobo,57,Drink,16,3
+847,Fresh Silog,464,Dessert,33,2
+848,Mango Pancit,87,Snack,14,3
+849,Tofu Pancit,101,Appetizer,41,4
+850,Spicy Shake,205,Noodles,39,4
+851,Beef Tinola,96,Dessert,12,3
+852,Beef Lumpia,100,Rice Meal,12,5
+853,Tangy Shake,134,Soup,37,5
+854,Pork Halo-Halo,225,Rice Meal,34,1
+855,Coconut Soup,406,Main Dish,25,5
+856,Shrimp Menudo,400,Noodles,19,4
+857,Coconut Menudo,484,Main Dish,13,4
+858,Mango Silog,104,Soup,22,5
+859,Creamy Salad,385,Appetizer,28,1
+860,Smoky Shake,319,Appetizer,39,5
+861,Squid Bistek,48,Drink,6,1
+862,Shrimp Adobo,86,Noodles,21,1
+863,Smoky Sinigang,255,Drink,16,5
+864,Smoky Pancit,74,Rice Meal,42,3
+865,Sweet Salad,164,Soup,19,4
+866,Crispy Kare-Kare,405,Appetizer,44,3
+867,Sweet Salad,40,Snack,20,4
+868,Shrimp Nilaga,395,Drink,17,4
+869,Coconut Nilaga,374,Drink,22,4
+870,Fresh Tinola,420,Noodles,12,2
+871,Tofu Pasta,124,Rice Meal,42,3
+872,Crispy Sinigang,494,Noodles,22,1
+873,Crispy Burger,309,Noodles,38,5
+874,Smoky Bistek,58,Main Dish,41,3
+875,Spicy Menudo,131,Drink,18,1
+876,Sweet Kare-Kare,227,Main Dish,19,4
+877,Chicken Salad,72,Rice Meal,36,2
+878,Chicken Bistek,348,Soup,23,5
+879,Coconut Sandwich,493,Dessert,19,1
+880,Spicy Shake,410,Rice Meal,8,2
+881,Chicken Sinigang,322,Noodles,25,2
+882,Tofu Bistek,417,Snack,19,5
+883,Cheesy Fried Rice,239,Noodles,16,2
+884,Spicy Caldereta,109,Snack,11,3
+885,Cheesy Kare-Kare,414,Noodles,35,5
+886,Tofu Fried Rice,493,Main Dish,27,4
+887,Chicken Sandwich,369,Soup,7,2
+888,Coconut Menudo,336,Dessert,24,1
+889,Mango Silog,103,Rice Meal,6,2
+890,Cheesy Shake,242,Main Dish,29,5
+891,Garlic Sisig,341,Appetizer,33,2
+892,Veggie Lumpia,136,Drink,11,2
+893,Shrimp Pasta,406,Snack,7,4
+894,Tangy Soup,403,Main Dish,38,4
+895,Beef Adobo,380,Appetizer,16,5
+896,Spicy Adobo,24,Dessert,29,3
+897,Fresh Pasta,413,Dessert,21,5
+898,Egg Kare-Kare,437,Appetizer,31,5
+899,Beef Shake,54,Snack,9,2
+900,Beef Tinola,270,Dessert,21,4
+901,Spicy Soup,266,Drink,43,3
+902,Tofu Soup,183,Main Dish,30,1
+903,Veggie Silog,192,Drink,20,5
+904,Shrimp Burger,335,Main Dish,44,4
+905,Garlic Caldereta,240,Soup,44,5
+906,Mango Nilaga,115,Noodles,18,5
+907,Beef Sisig,167,Snack,9,2
+908,Tangy Shake,150,Noodles,24,4
+909,Mango Sinigang,59,Drink,11,5
+910,Coconut Bistek,120,Snack,9,3
+911,Coconut Salad,467,Rice Meal,41,1
+912,Spicy Lumpia,299,Noodles,36,3
+913,Tangy Pasta,60,Drink,37,2
+914,Tofu Kare-Kare,64,Drink,26,3
+915,Fresh Menudo,460,Main Dish,29,3
+916,Cheesy Kare-Kare,214,Soup,15,3
+917,Coconut Lumpia,277,Snack,17,1
+918,Creamy Sandwich,73,Rice Meal,19,4
+919,Tangy Nilaga,21,Main Dish,37,3
+920,Pork Shake,434,Rice Meal,12,1
+921,Fish Sandwich,355,Main Dish,26,5
+922,Pork Sisig,52,Appetizer,28,4
+923,Fresh Lumpia,489,Drink,8,1
+924,Crispy Burger,35,Drink,41,1
+925,Pork Soup,47,Dessert,8,3
+926,Squid Shake,60,Snack,19,5
+927,Fish Caldereta,21,Appetizer,41,3
+928,Tofu Caldereta,87,Drink,20,4
+929,Egg Nilaga,269,Rice Meal,18,3
+930,Tofu Sinigang,129,Appetizer,31,5
+931,Fresh Lumpia,93,Soup,18,3
+932,Veggie Bistek,301,Drink,13,2
+933,Veggie Menudo,442,Appetizer,15,5
+934,Creamy Sisig,279,Appetizer,23,3
+935,Coconut Tinola,231,Snack,26,1
+936,Garlic Caldereta,366,Drink,11,4
+937,Mango Pasta,233,Drink,44,4
+938,Squid Shake,474,Snack,10,5
+939,Spicy Nilaga,273,Main Dish,20,3
+940,Creamy Kare-Kare,23,Appetizer,15,1
+941,Squid Kare-Kare,83,Appetizer,9,5
+942,Egg Shake,419,Noodles,22,1
+943,Pork Tinola,200,Dessert,13,5
+944,Creamy Shake,399,Main Dish,6,4
+945,Squid Halo-Halo,160,Main Dish,27,5
+946,Fish Soup,213,Dessert,9,2
+947,Egg Tinola,230,Soup,31,1
+948,Squid Nilaga,435,Noodles,18,5
+949,Garlic Pasta,411,Appetizer,31,3
+950,Fresh Fried Rice,449,Soup,34,2
+951,Smoky Fried Rice,35,Dessert,14,5
+952,Veggie Nilaga,189,Dessert,15,5
+953,Fresh Sinigang,109,Dessert,35,1
+954,Spicy Kare-Kare,354,Noodles,14,2
+955,Cheesy Salad,363,Main Dish,44,5
+956,Egg Fried Rice,421,Soup,7,2
+957,Fish Soup,78,Drink,17,2
+958,Creamy Sinigang,144,Drink,26,2
+959,Squid Pancit,297,Rice Meal,6,1
+960,Beef Tinola,313,Drink,13,3
+961,Smoky Silog,478,Rice Meal,32,1
+962,Tangy Lumpia,480,Rice Meal,9,2
+963,Coconut Soup,137,Noodles,29,3
+964,Shrimp Fried Rice,228,Rice Meal,27,2
+965,Fish Sandwich,383,Main Dish,7,5
+966,Cheesy Halo-Halo,359,Soup,42,4
+967,Creamy Sinigang,455,Appetizer,27,4
+968,Chicken Salad,365,Main Dish,18,5
+969,Chicken Silog,470,Soup,11,4
+970,Beef Sandwich,177,Drink,28,3
+971,Coconut Halo-Halo,486,Rice Meal,27,3
+972,Tangy Sandwich,417,Soup,32,2
+973,Beef Salad,62,Rice Meal,8,5
+974,Crispy Bistek,36,Soup,41,3
+975,Spicy Adobo,113,Soup,6,5
+976,Fish Sinigang,336,Dessert,36,1
+977,Fish Pasta,78,Dessert,13,5
+978,Cheesy Fried Rice,378,Main Dish,17,5
+979,Shrimp Silog,148,Rice Meal,29,2
+980,Spicy Lumpia,80,Dessert,33,3
+981,Veggie Soup,469,Noodles,29,5
+982,Tofu Caldereta,301,Appetizer,24,4
+983,Beef Halo-Halo,373,Dessert,30,3
+984,Spicy Kare-Kare,233,Main Dish,19,2
+985,Veggie Tinola,186,Snack,12,5
+986,Mango Bistek,208,Rice Meal,26,1
+987,Pork Kare-Kare,249,Snack,33,4
+988,Squid Halo-Halo,85,Snack,15,3
+989,Shrimp Caldereta,312,Dessert,35,1
+990,Smoky Sinigang,178,Appetizer,32,2
+991,Creamy Burger,399,Dessert,9,2
+992,Chicken Halo-Halo,336,Noodles,45,2
+993,Creamy Silog,417,Drink,40,2
+994,Tofu Soup,346,Main Dish,19,2
+995,Beef Adobo,303,Appetizer,36,4
+996,Tofu Sisig,486,Rice Meal,14,5
+997,Mango Pancit,286,Rice Meal,22,1
+998,Pork Lumpia,355,Snack,43,3
+999,Smoky Bistek,390,Main Dish,30,5
+1000,Tofu Sandwich,200,Dessert,34,2
